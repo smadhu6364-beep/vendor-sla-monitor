@@ -22,6 +22,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE_WEEKS = range(1, 9)
+# Output is noisy week to week, so only alert when it misses 2+ weeks in a row.
+MIN_WEEKS = {"Output below 98% of target": 2}
 
 
 def load(con: duckdb.DuckDBPyConnection, data_dir: Path) -> None:
@@ -68,7 +70,9 @@ def incidents(weekly: pd.DataFrame) -> pd.DataFrame:
                                  weeks=prev - start + 1))
                 if w is not None:
                     start = prev = w
-    return pd.DataFrame(rows, columns=["vendor", "issue", "first_week", "last_week", "weeks"])
+    df = pd.DataFrame(rows, columns=["vendor", "issue", "first_week", "last_week", "weeks"])
+    keep = df.apply(lambda r: r["weeks"] >= MIN_WEEKS.get(r["issue"], 1), axis=1)
+    return df[keep].reset_index(drop=True)
 
 
 def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dict:
