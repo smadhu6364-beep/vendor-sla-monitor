@@ -84,7 +84,8 @@ def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dic
 
     inv_flags = recon[recon["needs_review"]]
     alerts = pd.concat([
-        inc.assign(detail=lambda d: "weeks " + d["first_week"].astype(str) + "-" + d["last_week"].astype(str)),
+        inc.assign(detail=lambda d: d.apply(lambda r: f"week {r.first_week}" if r.first_week == r.last_week
+                                              else f"weeks {r.first_week}-{r.last_week}", axis=1)),
         pd.DataFrame(dict(vendor=inv_flags["vendor"], issue="Invoice hours above log (>2%)",
                           detail=inv_flags["month"] + ": +" + (inv_flags["hours_variance"] * 100).round(1).astype(str)
                           + "% (EUR " + inv_flags["overbilled_eur"].astype(str) + ")")),

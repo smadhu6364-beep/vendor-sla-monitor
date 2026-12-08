@@ -24,8 +24,9 @@ def weeks_flagged(alerts, vendor, issue):
     hits = alerts[(alerts.vendor == vendor) & (alerts.issue == issue)]
     weeks = set()
     for d in hits.detail:
-        a, b = d.replace("weeks ", "").split("-")
-        weeks.update(range(int(a), int(b) + 1))
+        span = d.replace("weeks ", "").replace("week ", "")
+        a, _, b = span.partition("-")
+        weeks.update(range(int(a), int(b or a) + 1))
     return weeks
 
 
