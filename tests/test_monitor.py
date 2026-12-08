@@ -97,3 +97,12 @@ def test_cusum_catches_drift_and_ignores_one_off_dip(result):
 def test_drift_caught_by_p_chart(result):
     _, alerts = result
     assert weeks_flagged(alerts, "Vendor D", "Quality out of control (p-chart)")
+
+
+def test_ranking_is_complete_and_shows_disputed_money(result):
+    payload, _ = result
+    rk = {r["vendor"]: r for r in payload["ranking"]}
+    assert len(rk) == 6
+    assert all(0 <= r["score"] <= 100 for r in rk.values())
+    assert rk["Vendor B"]["disputed_eur"] == pytest.approx(5973.75, abs=0.5)
+    assert all(r["cost_per_accepted_task_eur"] > 0 for r in rk.values())

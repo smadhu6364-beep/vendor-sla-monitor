@@ -108,6 +108,9 @@ def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dic
     weekly = add_cusum(add_p_chart(run_sql(con, "weekly_sla.sql")))
     recon = run_sql(con, "invoice_reconciliation.sql")
     inc = incidents(weekly)
+    con.register("weekly", weekly)
+    con.register("recon", recon)
+    ranking = run_sql(con, "vendor_ranking.sql")
 
     inv_flags = recon[recon["needs_review"]]
     alerts = pd.concat([
@@ -124,9 +127,12 @@ def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dic
         "weekly": weekly.round(4).to_dict(orient="records"),
         "invoices": recon.round(4).to_dict(orient="records"),
         "alerts": alerts.to_dict(orient="records"),
+        "ranking": ranking.to_dict(orient="records"),
     }
     (out_dir / "dashboard.json").write_text(json.dumps(payload, default=str, indent=1))
     print(alerts.to_string(index=False))
+    print()
+    print(ranking[["rank", "vendor", "score", "cost_per_accepted_task_eur", "disputed_eur"]].to_string(index=False))
     return payload
 
 
