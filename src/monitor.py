@@ -1,0 +1,102 @@
+"""Vendor SLA monitor.
+
+1. Loads the ops log and invoices into DuckDB (in memory).
+2. Runs the SQL scorecard and invoice reconciliation in sql/.
+3. Adds a p-chart (statistical process control) on each vendor's weekly QA
+   pass rate: a week is "out of control" if it falls below
+   p_bar - 3 * sqrt(p_bar * (1 - p_bar) / n), where p_bar is the vendor's own
+   pass rate in a baseline period (weeks 1-8) and n is that week's QA sample.
+   This catches quality drops that are unusual FOR THAT VENDOR, even before
+   they break the flat 95% SLA.
+4. Groups breaches into incidents and writes output/alerts.csv and
+   output/dashboard.json (the data behind the dashboard).
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import duckdb
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+BASELINE_WEEKS = range(1, 9)
+
+
+def load(con: duckdb.DuckDBPyConnection, data_dir: Path) -> None:
+    con.execute(f"CREATE OR REPLACE VIEW daily_ops AS SELECT * FROM read_csv_auto('{(data_dir / 'daily_ops.csv').as_posix()}')")
+    con.execute(f"CREATE OR REPLACE VIEW invoices AS SELECT * FROM read_csv_auto('{(data_dir / 'invoices.csv').as_posix()}')")
+
+
+def run_sql(con: duckdb.DuckDBPyConnection, name: str) -> pd.DataFrame:
+    return con.execute((ROOT / "sql" / name).read_text()).df()
+
+
+def add_p_chart(weekly: pd.DataFrame) -> pd.DataFrame:
+    out = []
+    for vendor, g in weekly.groupby("vendor"):
+        base = g[g["week"].isin(BASELINE_WEEKS)]
+        p_bar = (base["qa_rate"] * base["qa_n"]).sum() / base["qa_n"].sum()
+        g = g.copy()
+        g["p_bar"] = p_bar
+        g["lcl"] = p_bar - 3 * np.sqrt(p_bar * (1 - p_bar) / g["qa_n"])
+        g["qa_out_of_control"] = g["qa_rate"] < g["lcl"]
+        out.append(g)
+    return pd.concat(out, ignore_index=True)
+
+
+def incidents(weekly: pd.DataFrame) -> pd.DataFrame:
+    """Turn week-level breaches into incidents (runs of consecutive weeks)."""
+    checks = {
+        "Quality below 95% SLA": ~weekly["quality_met"],
+        "Quality out of control (p-chart)": weekly["qa_out_of_control"],
+        "Output below 98% of target": ~weekly["output_met"],
+        "Attendance below 92%": ~weekly["attendance_met"],
+    }
+    rows = []
+    for issue, mask in checks.items():
+        hit = weekly[mask][["vendor", "week"]]
+        for vendor, g in hit.groupby("vendor"):
+            weeks = sorted(g["week"])
+            start = prev = weeks[0]
+            for w in weeks[1:] + [None]:
+                if w is not None and w == prev + 1:
+                    prev = w
+                    continue
+                rows.append(dict(vendor=vendor, issue=issue, first_week=start, last_week=prev,
+                                 weeks=prev - start + 1))
+                if w is not None:
+                    start = prev = w
+    return pd.DataFrame(rows, columns=["vendor", "issue", "first_week", "last_week", "weeks"])
+
+
+def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dict:
+    con = duckdb.connect()
+    load(con, data_dir)
+    weekly = add_p_chart(run_sql(con, "weekly_sla.sql"))
+    recon = run_sql(con, "invoice_reconciliation.sql")
+    inc = incidents(weekly)
+
+    inv_flags = recon[recon["needs_review"]]
+    alerts = pd.concat([
+        inc.assign(detail=lambda d: "weeks " + d["first_week"].astype(str) + "-" + d["last_week"].astype(str)),
+        pd.DataFrame(dict(vendor=inv_flags["vendor"], issue="Invoice hours above log (>2%)",
+                          detail=inv_flags["month"] + ": +" + (inv_flags["hours_variance"] * 100).round(1).astype(str)
+                          + "% (EUR " + inv_flags["overbilled_eur"].astype(str) + ")")),
+    ], ignore_index=True)[["vendor", "issue", "detail"]]
+
+    out_dir.mkdir(exist_ok=True)
+    alerts.to_csv(out_dir / "alerts.csv", index=False)
+    payload = {
+        "weekly": weekly.round(4).to_dict(orient="records"),
+        "invoices": recon.round(4).to_dict(orient="records"),
+        "alerts": alerts.to_dict(orient="records"),
+    }
+    (out_dir / "dashboard.json").write_text(json.dumps(payload, default=str, indent=1))
+    print(alerts.to_string(index=False))
+    return payload
+
+
+if __name__ == "__main__":
+    main()
