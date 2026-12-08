@@ -57,7 +57,8 @@ def build_daily(rng: np.random.Generator) -> pd.DataFrame:
                 hours = round(hc_present * rng.normal(7.6, 0.2), 1)
 
                 target = hc_planned * 60          # 60 tasks per planned person per day
-                output_ratio = rng.normal(1.0, 0.03) * (hc_present / hc_planned)
+                # Vendors staff for ~4% normal absence, so only absence beyond that hurts output.
+                output_ratio = rng.normal(1.0, 0.03) * min((hc_present / hc_planned) / 0.96, 1.05)
                 if vendor == PLANTED["backlog"]["vendor"] and d.strftime("%Y-%m") == PLANTED["backlog"]["month"]:
                     output_ratio *= 0.88
                 done = int(target * output_ratio)
