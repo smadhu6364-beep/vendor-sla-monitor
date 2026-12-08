@@ -1,0 +1,1561 @@
+date,week,vendor,workstream,hc_planned,hc_present,hours_logged,tasks_target,tasks_done,qa_sampled,qa_passed
+2026-06-01,1,Vendor A,Annotation,20,19,140.4,1200,1165,58,58
+2026-06-02,1,Vendor A,Annotation,20,19,144.9,1200,1129,56,55
+2026-06-03,1,Vendor A,Annotation,20,19,147.4,1200,1142,57,56
+2026-06-04,1,Vendor A,Annotation,20,19,145.8,1200,1107,55,54
+2026-06-05,1,Vendor A,Annotation,20,19,141.8,1200,1181,59,57
+2026-06-08,2,Vendor A,Annotation,20,19,146.4,1200,1152,57,55
+2026-06-09,2,Vendor A,Annotation,20,20,150.4,1200,1181,59,58
+2026-06-10,2,Vendor A,Annotation,20,20,151.5,1200,1169,58,56
+2026-06-11,2,Vendor A,Annotation,20,19,146.5,1200,1117,55,54
+2026-06-12,2,Vendor A,Annotation,20,19,147.7,1200,1147,57,57
+2026-06-15,3,Vendor A,Annotation,20,19,146.8,1200,1090,54,53
+2026-06-16,3,Vendor A,Annotation,20,19,143.4,1200,1191,59,57
+2026-06-17,3,Vendor A,Annotation,20,19,143.1,1200,1145,57,56
+2026-06-18,3,Vendor A,Annotation,20,19,143.1,1200,1124,56,55
+2026-06-19,3,Vendor A,Annotation,20,19,140.1,1200,1108,55,55
+2026-06-22,4,Vendor A,Annotation,20,19,142.8,1200,1145,57,56
+2026-06-23,4,Vendor A,Annotation,20,19,141.9,1200,1127,56,54
+2026-06-24,4,Vendor A,Annotation,20,19,142.6,1200,1140,57,55
+2026-06-25,4,Vendor A,Annotation,20,19,144.0,1200,1125,56,55
+2026-06-26,4,Vendor A,Annotation,20,19,139.4,1200,1105,55,53
+2026-06-29,5,Vendor A,Annotation,20,19,149.3,1200,1127,56,55
+2026-06-30,5,Vendor A,Annotation,20,19,140.8,1200,1128,56,56
+2026-07-01,5,Vendor A,Annotation,20,19,145.3,1200,1119,55,52
+2026-07-02,5,Vendor A,Annotation,20,19,145.3,1200,1140,57,56
+2026-07-03,5,Vendor A,Annotation,20,19,145.1,1200,1147,57,57
+2026-07-06,6,Vendor A,Annotation,20,19,150.0,1200,1099,54,51
+2026-07-07,6,Vendor A,Annotation,20,19,139.2,1200,1161,58,54
+2026-07-08,6,Vendor A,Annotation,20,19,145.6,1200,1168,58,57
+2026-07-09,6,Vendor A,Annotation,20,19,140.6,1200,1067,53,52
+2026-07-10,6,Vendor A,Annotation,20,19,142.1,1200,1135,56,54
+2026-07-13,7,Vendor A,Annotation,20,19,140.5,1200,1082,54,53
+2026-07-14,7,Vendor A,Annotation,20,19,151.1,1200,1144,57,54
+2026-07-15,7,Vendor A,Annotation,20,19,140.7,1200,1115,55,54
+2026-07-16,7,Vendor A,Annotation,20,19,141.0,1200,1171,58,57
+2026-07-17,7,Vendor A,Annotation,20,19,141.9,1200,1155,57,56
+2026-07-20,8,Vendor A,Annotation,20,19,145.1,1200,1194,59,56
+2026-07-21,8,Vendor A,Annotation,20,19,149.4,1200,1147,57,56
+2026-07-22,8,Vendor A,Annotation,20,19,150.2,1200,1146,57,56
+2026-07-23,8,Vendor A,Annotation,20,20,158.9,1200,1193,59,57
+2026-07-24,8,Vendor A,Annotation,20,19,141.0,1200,1162,58,57
+2026-07-27,9,Vendor A,Annotation,20,19,145.7,1200,1188,59,57
+2026-07-28,9,Vendor A,Annotation,20,19,144.2,1200,1111,55,54
+2026-07-29,9,Vendor A,Annotation,20,19,147.9,1200,1094,54,54
+2026-07-30,9,Vendor A,Annotation,20,19,142.6,1200,1128,56,55
+2026-07-31,9,Vendor A,Annotation,20,20,151.4,1200,1174,58,56
+2026-08-03,10,Vendor A,Annotation,20,19,140.3,1200,1143,57,53
+2026-08-04,10,Vendor A,Annotation,20,20,148.6,1200,1189,59,56
+2026-08-05,10,Vendor A,Annotation,20,19,149.0,1200,1115,55,54
+2026-08-06,10,Vendor A,Annotation,20,19,140.4,1200,1121,56,54
+2026-08-07,10,Vendor A,Annotation,20,19,138.8,1200,1212,60,57
+2026-08-10,11,Vendor A,Annotation,20,20,163.6,1200,1157,57,57
+2026-08-11,11,Vendor A,Annotation,20,20,148.1,1200,1191,59,59
+2026-08-12,11,Vendor A,Annotation,20,19,143.9,1200,1092,54,54
+2026-08-13,11,Vendor A,Annotation,20,19,142.3,1200,1156,57,56
+2026-08-14,11,Vendor A,Annotation,20,19,144.6,1200,1140,57,57
+2026-08-17,12,Vendor A,Annotation,20,19,152.4,1200,1193,59,59
+2026-08-18,12,Vendor A,Annotation,20,19,148.9,1200,1148,57,57
+2026-08-19,12,Vendor A,Annotation,20,19,146.1,1200,1102,55,53
+2026-08-20,12,Vendor A,Annotation,20,19,143.3,1200,1136,56,55
+2026-08-21,12,Vendor A,Annotation,20,20,141.7,1200,1191,59,58
+2026-08-24,13,Vendor A,Annotation,20,19,137.7,1200,1151,57,57
+2026-08-25,13,Vendor A,Annotation,20,19,143.2,1200,1137,56,55
+2026-08-26,13,Vendor A,Annotation,20,20,154.3,1200,1262,63,62
+2026-08-27,13,Vendor A,Annotation,20,20,153.8,1200,1229,61,59
+2026-08-28,13,Vendor A,Annotation,20,19,148.2,1200,1099,54,52
+2026-08-31,14,Vendor A,Annotation,20,19,148.9,1200,1165,58,58
+2026-09-01,14,Vendor A,Annotation,20,19,144.1,1200,1099,54,52
+2026-09-02,14,Vendor A,Annotation,20,19,141.7,1200,1105,55,54
+2026-09-03,14,Vendor A,Annotation,20,19,145.6,1200,1179,58,57
+2026-09-04,14,Vendor A,Annotation,20,19,144.7,1200,1154,57,56
+2026-09-07,15,Vendor A,Annotation,20,19,146.6,1200,1085,54,53
+2026-09-08,15,Vendor A,Annotation,20,19,142.2,1200,1167,58,56
+2026-09-09,15,Vendor A,Annotation,20,19,145.4,1200,1110,55,55
+2026-09-10,15,Vendor A,Annotation,20,19,148.2,1200,1103,55,53
+2026-09-11,15,Vendor A,Annotation,20,19,141.3,1200,1146,57,56
+2026-09-14,16,Vendor A,Annotation,20,20,155.4,1200,1230,61,59
+2026-09-15,16,Vendor A,Annotation,20,19,136.8,1200,1194,59,59
+2026-09-16,16,Vendor A,Annotation,20,20,145.6,1200,1154,57,55
+2026-09-17,16,Vendor A,Annotation,20,19,146.4,1200,1149,57,51
+2026-09-18,16,Vendor A,Annotation,20,19,142.6,1200,1155,57,51
+2026-09-21,17,Vendor A,Annotation,20,19,144.9,1200,1165,58,58
+2026-09-22,17,Vendor A,Annotation,20,19,143.7,1200,1146,57,54
+2026-09-23,17,Vendor A,Annotation,20,19,143.4,1200,1135,56,55
+2026-09-24,17,Vendor A,Annotation,20,19,138.8,1200,1060,53,50
+2026-09-25,17,Vendor A,Annotation,20,19,145.2,1200,1177,58,58
+2026-09-28,18,Vendor A,Annotation,20,19,149.5,1200,1143,57,57
+2026-09-29,18,Vendor A,Annotation,20,19,141.0,1200,1127,56,52
+2026-09-30,18,Vendor A,Annotation,20,19,145.9,1200,1104,55,52
+2026-10-01,18,Vendor A,Annotation,20,19,147.9,1200,1119,55,51
+2026-10-02,18,Vendor A,Annotation,20,19,146.0,1200,1133,56,56
+2026-10-05,19,Vendor A,Annotation,20,20,150.6,1200,1146,57,56
+2026-10-06,19,Vendor A,Annotation,20,20,153.5,1200,1195,59,58
+2026-10-07,19,Vendor A,Annotation,20,20,152.3,1200,1205,60,59
+2026-10-08,19,Vendor A,Annotation,20,19,144.3,1200,1150,57,56
+2026-10-09,19,Vendor A,Annotation,20,19,140.2,1200,1124,56,55
+2026-10-12,20,Vendor A,Annotation,20,20,148.2,1200,1212,60,58
+2026-10-13,20,Vendor A,Annotation,20,19,146.8,1200,1128,56,55
+2026-10-14,20,Vendor A,Annotation,20,19,154.3,1200,1147,57,55
+2026-10-15,20,Vendor A,Annotation,20,19,144.2,1200,1134,56,55
+2026-10-16,20,Vendor A,Annotation,20,19,146.9,1200,1177,58,57
+2026-10-19,21,Vendor A,Annotation,20,19,143.2,1200,1171,58,58
+2026-10-20,21,Vendor A,Annotation,20,19,138.7,1200,1186,59,58
+2026-10-21,21,Vendor A,Annotation,20,19,133.1,1200,1121,56,55
+2026-10-22,21,Vendor A,Annotation,20,19,146.2,1200,1086,54,52
+2026-10-23,21,Vendor A,Annotation,20,19,147.4,1200,1151,57,57
+2026-10-26,22,Vendor A,Annotation,20,19,150.6,1200,1106,55,50
+2026-10-27,22,Vendor A,Annotation,20,19,149.7,1200,1124,56,55
+2026-10-28,22,Vendor A,Annotation,20,19,150.3,1200,1127,56,53
+2026-10-29,22,Vendor A,Annotation,20,19,138.5,1200,1161,58,56
+2026-10-30,22,Vendor A,Annotation,20,18,134.0,1200,1025,51,49
+2026-11-02,23,Vendor A,Annotation,20,19,143.4,1200,1134,56,55
+2026-11-03,23,Vendor A,Annotation,20,19,146.9,1200,1153,57,55
+2026-11-04,23,Vendor A,Annotation,20,20,151.7,1200,1188,59,56
+2026-11-05,23,Vendor A,Annotation,20,19,141.0,1200,1137,56,54
+2026-11-06,23,Vendor A,Annotation,20,19,147.8,1200,1165,58,55
+2026-11-09,24,Vendor A,Annotation,20,19,145.1,1200,1090,54,53
+2026-11-10,24,Vendor A,Annotation,20,19,145.1,1200,1090,54,53
+2026-11-11,24,Vendor A,Annotation,20,19,145.8,1200,1057,52,49
+2026-11-12,24,Vendor A,Annotation,20,19,147.1,1200,1208,60,58
+2026-11-13,24,Vendor A,Annotation,20,19,150.5,1200,1098,54,52
+2026-11-16,25,Vendor A,Annotation,20,19,139.5,1200,1125,56,51
+2026-11-17,25,Vendor A,Annotation,20,19,137.7,1200,1157,57,57
+2026-11-18,25,Vendor A,Annotation,20,19,142.0,1200,1158,57,57
+2026-11-19,25,Vendor A,Annotation,20,19,146.4,1200,1104,55,53
+2026-11-20,25,Vendor A,Annotation,20,19,141.3,1200,1096,54,54
+2026-11-23,26,Vendor A,Annotation,20,19,149.9,1200,1124,56,55
+2026-11-24,26,Vendor A,Annotation,20,19,146.2,1200,1121,56,54
+2026-11-25,26,Vendor A,Annotation,20,19,135.2,1200,1195,59,59
+2026-11-26,26,Vendor A,Annotation,20,19,143.2,1200,1130,56,56
+2026-11-27,26,Vendor A,Annotation,20,19,146.4,1200,1088,54,49
+2026-06-01,1,Vendor A,Model evaluation,12,12,90.4,720,716,35,31
+2026-06-02,1,Vendor A,Model evaluation,12,11,79.8,720,663,33,32
+2026-06-03,1,Vendor A,Model evaluation,12,11,87.3,720,638,31,31
+2026-06-04,1,Vendor A,Model evaluation,12,11,84.0,720,684,34,31
+2026-06-05,1,Vendor A,Model evaluation,12,12,89.0,720,712,35,35
+2026-06-08,2,Vendor A,Model evaluation,12,11,84.7,720,649,32,31
+2026-06-09,2,Vendor A,Model evaluation,12,12,89.5,720,691,34,34
+2026-06-10,2,Vendor A,Model evaluation,12,12,92.2,720,728,36,35
+2026-06-11,2,Vendor A,Model evaluation,12,12,94.2,720,708,35,35
+2026-06-12,2,Vendor A,Model evaluation,12,12,94.8,720,710,35,34
+2026-06-15,3,Vendor A,Model evaluation,12,11,85.7,720,615,30,30
+2026-06-16,3,Vendor A,Model evaluation,12,11,81.5,720,641,32,32
+2026-06-17,3,Vendor A,Model evaluation,12,11,81.3,720,658,32,31
+2026-06-18,3,Vendor A,Model evaluation,12,11,84.8,720,655,32,32
+2026-06-19,3,Vendor A,Model evaluation,12,12,88.7,720,719,35,34
+2026-06-22,4,Vendor A,Model evaluation,12,11,85.1,720,653,32,32
+2026-06-23,4,Vendor A,Model evaluation,12,12,85.7,720,687,34,34
+2026-06-24,4,Vendor A,Model evaluation,12,12,93.0,720,695,34,32
+2026-06-25,4,Vendor A,Model evaluation,12,12,92.5,720,715,35,35
+2026-06-26,4,Vendor A,Model evaluation,12,12,93.1,720,685,34,34
+2026-06-29,5,Vendor A,Model evaluation,12,12,88.8,720,679,33,31
+2026-06-30,5,Vendor A,Model evaluation,12,12,92.4,720,711,35,35
+2026-07-01,5,Vendor A,Model evaluation,12,11,81.4,720,700,35,35
+2026-07-02,5,Vendor A,Model evaluation,12,11,85.5,720,672,33,33
+2026-07-03,5,Vendor A,Model evaluation,12,12,93.0,720,733,36,36
+2026-07-06,6,Vendor A,Model evaluation,12,12,89.9,720,692,34,33
+2026-07-07,6,Vendor A,Model evaluation,12,12,91.8,720,749,37,37
+2026-07-08,6,Vendor A,Model evaluation,12,11,84.5,720,661,33,33
+2026-07-09,6,Vendor A,Model evaluation,12,12,95.5,720,739,36,34
+2026-07-10,6,Vendor A,Model evaluation,12,12,90.7,720,696,34,34
+2026-07-13,7,Vendor A,Model evaluation,12,11,84.7,720,667,33,33
+2026-07-14,7,Vendor A,Model evaluation,12,12,93.7,720,742,37,36
+2026-07-15,7,Vendor A,Model evaluation,12,11,84.4,720,667,33,32
+2026-07-16,7,Vendor A,Model evaluation,12,11,80.9,720,653,32,32
+2026-07-17,7,Vendor A,Model evaluation,12,11,84.2,720,650,32,30
+2026-07-20,8,Vendor A,Model evaluation,12,11,84.1,720,665,33,33
+2026-07-21,8,Vendor A,Model evaluation,12,12,88.4,720,674,33,31
+2026-07-22,8,Vendor A,Model evaluation,12,12,90.9,720,746,37,35
+2026-07-23,8,Vendor A,Model evaluation,12,12,88.5,720,711,35,33
+2026-07-24,8,Vendor A,Model evaluation,12,11,86.7,720,696,34,31
+2026-07-27,9,Vendor A,Model evaluation,12,12,95.4,720,717,35,35
+2026-07-28,9,Vendor A,Model evaluation,12,12,93.2,720,704,35,33
+2026-07-29,9,Vendor A,Model evaluation,12,11,85.6,720,660,33,33
+2026-07-30,9,Vendor A,Model evaluation,12,12,92.2,720,678,33,33
+2026-07-31,9,Vendor A,Model evaluation,12,11,83.5,720,661,33,33
+2026-08-03,10,Vendor A,Model evaluation,12,11,82.7,720,648,32,32
+2026-08-04,10,Vendor A,Model evaluation,12,11,85.2,720,661,33,33
+2026-08-05,10,Vendor A,Model evaluation,12,12,90.7,720,717,35,33
+2026-08-06,10,Vendor A,Model evaluation,12,12,88.5,720,694,34,34
+2026-08-07,10,Vendor A,Model evaluation,12,12,90.2,720,665,33,32
+2026-08-10,11,Vendor A,Model evaluation,12,11,82.7,720,660,33,31
+2026-08-11,11,Vendor A,Model evaluation,12,11,81.7,720,669,33,32
+2026-08-12,11,Vendor A,Model evaluation,12,12,90.8,720,754,37,37
+2026-08-13,11,Vendor A,Model evaluation,12,11,80.8,720,661,33,33
+2026-08-14,11,Vendor A,Model evaluation,12,12,92.5,720,706,35,34
+2026-08-17,12,Vendor A,Model evaluation,12,12,92.5,720,749,37,37
+2026-08-18,12,Vendor A,Model evaluation,12,11,83.9,720,648,32,31
+2026-08-19,12,Vendor A,Model evaluation,12,11,84.5,720,655,32,32
+2026-08-20,12,Vendor A,Model evaluation,12,12,94.0,720,755,37,36
+2026-08-21,12,Vendor A,Model evaluation,12,11,83.4,720,678,33,31
+2026-08-24,13,Vendor A,Model evaluation,12,12,92.4,720,745,37,36
+2026-08-25,13,Vendor A,Model evaluation,12,12,84.2,720,728,36,35
+2026-08-26,13,Vendor A,Model evaluation,12,12,92.3,720,694,34,34
+2026-08-27,13,Vendor A,Model evaluation,12,11,88.5,720,659,32,32
+2026-08-28,13,Vendor A,Model evaluation,12,12,88.8,720,717,35,31
+2026-08-31,14,Vendor A,Model evaluation,12,11,82.0,720,678,33,33
+2026-09-01,14,Vendor A,Model evaluation,12,12,91.7,720,733,36,34
+2026-09-02,14,Vendor A,Model evaluation,12,12,90.2,720,689,34,32
+2026-09-03,14,Vendor A,Model evaluation,12,11,84.1,720,674,33,33
+2026-09-04,14,Vendor A,Model evaluation,12,11,84.3,720,654,32,32
+2026-09-07,15,Vendor A,Model evaluation,12,12,95.5,720,748,37,36
+2026-09-08,15,Vendor A,Model evaluation,12,12,91.5,720,722,36,35
+2026-09-09,15,Vendor A,Model evaluation,12,11,82.7,720,672,33,33
+2026-09-10,15,Vendor A,Model evaluation,12,12,90.3,720,736,36,36
+2026-09-11,15,Vendor A,Model evaluation,12,12,90.0,720,684,34,33
+2026-09-14,16,Vendor A,Model evaluation,12,12,90.5,720,712,35,34
+2026-09-15,16,Vendor A,Model evaluation,12,12,92.2,720,733,36,33
+2026-09-16,16,Vendor A,Model evaluation,12,11,83.7,720,659,32,30
+2026-09-17,16,Vendor A,Model evaluation,12,12,90.0,720,730,36,34
+2026-09-18,16,Vendor A,Model evaluation,12,12,89.9,720,737,36,36
+2026-09-21,17,Vendor A,Model evaluation,12,12,92.9,720,722,36,36
+2026-09-22,17,Vendor A,Model evaluation,12,11,84.8,720,641,32,31
+2026-09-23,17,Vendor A,Model evaluation,12,11,83.8,720,708,35,35
+2026-09-24,17,Vendor A,Model evaluation,12,12,92.2,720,722,36,36
+2026-09-25,17,Vendor A,Model evaluation,12,12,90.1,720,744,37,37
+2026-09-28,18,Vendor A,Model evaluation,12,11,84.6,720,688,34,33
+2026-09-29,18,Vendor A,Model evaluation,12,11,83.1,720,628,31,31
+2026-09-30,18,Vendor A,Model evaluation,12,12,97.9,720,707,35,35
+2026-10-01,18,Vendor A,Model evaluation,12,11,84.6,720,661,33,32
+2026-10-02,18,Vendor A,Model evaluation,12,11,80.2,720,672,33,32
+2026-10-05,19,Vendor A,Model evaluation,12,12,93.1,720,723,36,31
+2026-10-06,19,Vendor A,Model evaluation,12,12,95.0,720,730,36,36
+2026-10-07,19,Vendor A,Model evaluation,12,12,92.7,720,732,36,36
+2026-10-08,19,Vendor A,Model evaluation,12,12,87.9,720,702,35,35
+2026-10-09,19,Vendor A,Model evaluation,12,12,90.5,720,695,34,34
+2026-10-12,20,Vendor A,Model evaluation,12,12,93.9,720,712,35,35
+2026-10-13,20,Vendor A,Model evaluation,12,12,91.2,720,703,35,35
+2026-10-14,20,Vendor A,Model evaluation,12,11,87.5,720,658,32,30
+2026-10-15,20,Vendor A,Model evaluation,12,11,83.0,720,646,32,32
+2026-10-16,20,Vendor A,Model evaluation,12,12,91.3,720,720,36,35
+2026-10-19,21,Vendor A,Model evaluation,12,12,85.6,720,676,33,32
+2026-10-20,21,Vendor A,Model evaluation,12,12,92.3,720,711,35,34
+2026-10-21,21,Vendor A,Model evaluation,12,12,93.5,720,725,36,35
+2026-10-22,21,Vendor A,Model evaluation,12,12,91.2,720,751,37,37
+2026-10-23,21,Vendor A,Model evaluation,12,11,82.8,720,654,32,31
+2026-10-26,22,Vendor A,Model evaluation,12,11,89.0,720,695,34,34
+2026-10-27,22,Vendor A,Model evaluation,12,11,79.4,720,657,32,30
+2026-10-28,22,Vendor A,Model evaluation,12,11,81.9,720,662,33,32
+2026-10-29,22,Vendor A,Model evaluation,12,11,85.5,720,644,32,32
+2026-10-30,22,Vendor A,Model evaluation,12,11,82.9,720,667,33,31
+2026-11-02,23,Vendor A,Model evaluation,12,12,93.6,720,714,35,35
+2026-11-03,23,Vendor A,Model evaluation,12,12,88.3,720,699,34,34
+2026-11-04,23,Vendor A,Model evaluation,12,11,82.5,720,668,33,31
+2026-11-05,23,Vendor A,Model evaluation,12,11,82.0,720,642,32,32
+2026-11-06,23,Vendor A,Model evaluation,12,12,90.0,720,715,35,35
+2026-11-09,24,Vendor A,Model evaluation,12,11,79.6,720,615,30,28
+2026-11-10,24,Vendor A,Model evaluation,12,12,94.3,720,728,36,36
+2026-11-11,24,Vendor A,Model evaluation,12,12,92.9,720,707,35,34
+2026-11-12,24,Vendor A,Model evaluation,12,11,81.1,720,636,31,31
+2026-11-13,24,Vendor A,Model evaluation,12,11,83.7,720,671,33,33
+2026-11-16,25,Vendor A,Model evaluation,12,12,88.8,720,756,37,36
+2026-11-17,25,Vendor A,Model evaluation,12,12,90.2,720,680,34,34
+2026-11-18,25,Vendor A,Model evaluation,12,12,94.8,720,702,35,34
+2026-11-19,25,Vendor A,Model evaluation,12,11,85.3,720,659,32,32
+2026-11-20,25,Vendor A,Model evaluation,12,12,91.4,720,737,36,34
+2026-11-23,26,Vendor A,Model evaluation,12,11,81.8,720,673,33,32
+2026-11-24,26,Vendor A,Model evaluation,12,12,94.7,720,711,35,34
+2026-11-25,26,Vendor A,Model evaluation,12,12,89.8,720,754,37,37
+2026-11-26,26,Vendor A,Model evaluation,12,12,86.0,720,676,33,33
+2026-11-27,26,Vendor A,Model evaluation,12,12,88.0,720,719,35,35
+2026-06-01,1,Vendor B,Annotation,25,24,180.3,1500,1422,71,68
+2026-06-02,1,Vendor B,Annotation,25,24,174.8,1500,1411,70,67
+2026-06-03,1,Vendor B,Annotation,25,24,172.4,1500,1466,73,71
+2026-06-04,1,Vendor B,Annotation,25,23,170.2,1500,1431,71,68
+2026-06-05,1,Vendor B,Annotation,25,24,186.3,1500,1410,70,69
+2026-06-08,2,Vendor B,Annotation,25,25,189.0,1500,1516,75,71
+2026-06-09,2,Vendor B,Annotation,25,24,179.7,1500,1439,71,71
+2026-06-10,2,Vendor B,Annotation,25,24,183.8,1500,1371,68,67
+2026-06-11,2,Vendor B,Annotation,25,23,169.9,1500,1416,70,67
+2026-06-12,2,Vendor B,Annotation,25,25,192.3,1500,1529,76,75
+2026-06-15,3,Vendor B,Annotation,25,24,184.5,1500,1458,72,65
+2026-06-16,3,Vendor B,Annotation,25,25,191.6,1500,1467,73,69
+2026-06-17,3,Vendor B,Annotation,25,24,185.1,1500,1384,69,66
+2026-06-18,3,Vendor B,Annotation,25,24,180.6,1500,1418,70,68
+2026-06-19,3,Vendor B,Annotation,25,24,186.8,1500,1365,68,67
+2026-06-22,4,Vendor B,Annotation,25,24,177.0,1500,1497,74,72
+2026-06-23,4,Vendor B,Annotation,25,23,178.6,1500,1396,69,68
+2026-06-24,4,Vendor B,Annotation,25,24,185.1,1500,1447,72,67
+2026-06-25,4,Vendor B,Annotation,25,24,168.6,1500,1426,71,69
+2026-06-26,4,Vendor B,Annotation,25,24,188.4,1500,1393,69,67
+2026-06-29,5,Vendor B,Annotation,25,24,189.5,1500,1416,70,69
+2026-06-30,5,Vendor B,Annotation,25,25,193.0,1500,1491,74,69
+2026-07-01,5,Vendor B,Annotation,25,24,180.8,1500,1431,71,70
+2026-07-02,5,Vendor B,Annotation,25,24,183.6,1500,1468,73,72
+2026-07-03,5,Vendor B,Annotation,25,24,193.1,1500,1372,68,67
+2026-07-06,6,Vendor B,Annotation,25,24,193.1,1500,1483,74,73
+2026-07-07,6,Vendor B,Annotation,25,24,181.4,1500,1456,72,70
+2026-07-08,6,Vendor B,Annotation,25,24,186.4,1500,1479,73,72
+2026-07-09,6,Vendor B,Annotation,25,24,177.9,1500,1402,70,67
+2026-07-10,6,Vendor B,Annotation,25,24,180.3,1500,1312,65,63
+2026-07-13,7,Vendor B,Annotation,25,24,184.1,1500,1379,68,66
+2026-07-14,7,Vendor B,Annotation,25,24,193.6,1500,1505,75,73
+2026-07-15,7,Vendor B,Annotation,25,24,184.8,1500,1435,71,69
+2026-07-16,7,Vendor B,Annotation,25,24,193.4,1500,1443,72,70
+2026-07-17,7,Vendor B,Annotation,25,24,178.9,1500,1403,70,67
+2026-07-20,8,Vendor B,Annotation,25,24,176.2,1500,1381,69,65
+2026-07-21,8,Vendor B,Annotation,25,24,187.8,1500,1439,71,66
+2026-07-22,8,Vendor B,Annotation,25,24,192.5,1500,1377,68,67
+2026-07-23,8,Vendor B,Annotation,25,24,185.1,1500,1444,72,69
+2026-07-24,8,Vendor B,Annotation,25,24,186.6,1500,1380,69,68
+2026-07-27,9,Vendor B,Annotation,25,24,182.3,1500,1413,70,70
+2026-07-28,9,Vendor B,Annotation,25,24,183.9,1500,1390,69,68
+2026-07-29,9,Vendor B,Annotation,25,24,179.4,1500,1497,74,72
+2026-07-30,9,Vendor B,Annotation,25,24,172.3,1500,1438,71,71
+2026-07-31,9,Vendor B,Annotation,25,24,185.0,1500,1478,73,71
+2026-08-03,10,Vendor B,Annotation,25,24,179.0,1500,1496,74,70
+2026-08-04,10,Vendor B,Annotation,25,24,169.2,1500,1429,71,68
+2026-08-05,10,Vendor B,Annotation,25,24,188.2,1500,1432,71,68
+2026-08-06,10,Vendor B,Annotation,25,24,183.9,1500,1482,74,73
+2026-08-07,10,Vendor B,Annotation,25,24,186.0,1500,1367,68,64
+2026-08-10,11,Vendor B,Annotation,25,24,186.4,1500,1450,72,70
+2026-08-11,11,Vendor B,Annotation,25,24,173.9,1500,1405,70,69
+2026-08-12,11,Vendor B,Annotation,25,23,171.5,1500,1355,67,63
+2026-08-13,11,Vendor B,Annotation,25,24,178.9,1500,1473,73,72
+2026-08-14,11,Vendor B,Annotation,25,24,183.1,1500,1404,70,69
+2026-08-17,12,Vendor B,Annotation,25,24,176.8,1500,1447,72,71
+2026-08-18,12,Vendor B,Annotation,25,24,181.3,1500,1454,72,68
+2026-08-19,12,Vendor B,Annotation,25,24,182.5,1500,1484,74,73
+2026-08-20,12,Vendor B,Annotation,25,24,181.7,1500,1463,73,71
+2026-08-21,12,Vendor B,Annotation,25,23,164.0,1500,1419,70,68
+2026-08-24,13,Vendor B,Annotation,25,23,168.3,1500,1372,68,62
+2026-08-25,13,Vendor B,Annotation,25,24,183.9,1500,1450,72,70
+2026-08-26,13,Vendor B,Annotation,25,24,187.8,1500,1494,74,73
+2026-08-27,13,Vendor B,Annotation,25,25,192.5,1500,1508,75,71
+2026-08-28,13,Vendor B,Annotation,25,24,181.2,1500,1438,71,66
+2026-08-31,14,Vendor B,Annotation,25,24,196.4,1500,1363,68,68
+2026-09-01,14,Vendor B,Annotation,25,24,182.6,1500,1472,73,69
+2026-09-02,14,Vendor B,Annotation,25,24,171.1,1500,1508,75,71
+2026-09-03,14,Vendor B,Annotation,25,24,178.4,1500,1446,72,69
+2026-09-04,14,Vendor B,Annotation,25,24,173.9,1500,1482,74,72
+2026-09-07,15,Vendor B,Annotation,25,23,177.1,1500,1280,64,63
+2026-09-08,15,Vendor B,Annotation,25,24,181.8,1500,1490,74,71
+2026-09-09,15,Vendor B,Annotation,25,24,188.5,1500,1463,73,71
+2026-09-10,15,Vendor B,Annotation,25,23,176.6,1500,1307,65,61
+2026-09-11,15,Vendor B,Annotation,25,25,184.5,1500,1495,74,69
+2026-09-14,16,Vendor B,Annotation,25,24,183.5,1500,1440,72,69
+2026-09-15,16,Vendor B,Annotation,25,24,174.7,1500,1445,72,69
+2026-09-16,16,Vendor B,Annotation,25,23,179.3,1500,1395,69,69
+2026-09-17,16,Vendor B,Annotation,25,23,170.1,1500,1357,67,67
+2026-09-18,16,Vendor B,Annotation,25,24,179.8,1500,1450,72,67
+2026-09-21,17,Vendor B,Annotation,25,24,174.9,1500,1380,69,68
+2026-09-22,17,Vendor B,Annotation,25,24,180.2,1500,1542,77,77
+2026-09-23,17,Vendor B,Annotation,25,24,180.0,1500,1446,72,69
+2026-09-24,17,Vendor B,Annotation,25,25,187.7,1500,1511,75,72
+2026-09-25,17,Vendor B,Annotation,25,24,171.5,1500,1467,73,68
+2026-09-28,18,Vendor B,Annotation,25,24,179.6,1500,1417,70,69
+2026-09-29,18,Vendor B,Annotation,25,24,175.7,1500,1411,70,70
+2026-09-30,18,Vendor B,Annotation,25,24,177.9,1500,1417,70,68
+2026-10-01,18,Vendor B,Annotation,25,24,182.3,1500,1430,71,69
+2026-10-02,18,Vendor B,Annotation,25,24,175.8,1500,1431,71,70
+2026-10-05,19,Vendor B,Annotation,25,24,189.5,1500,1461,73,70
+2026-10-06,19,Vendor B,Annotation,25,24,179.6,1500,1453,72,71
+2026-10-07,19,Vendor B,Annotation,25,24,179.4,1500,1411,70,69
+2026-10-08,19,Vendor B,Annotation,25,24,190.6,1500,1537,76,75
+2026-10-09,19,Vendor B,Annotation,25,24,178.7,1500,1412,70,68
+2026-10-12,20,Vendor B,Annotation,25,24,176.6,1500,1476,73,69
+2026-10-13,20,Vendor B,Annotation,25,24,182.7,1500,1384,69,67
+2026-10-14,20,Vendor B,Annotation,25,24,175.9,1500,1449,72,68
+2026-10-15,20,Vendor B,Annotation,25,24,182.9,1500,1334,66,64
+2026-10-16,20,Vendor B,Annotation,25,24,187.7,1500,1371,68,67
+2026-10-19,21,Vendor B,Annotation,25,23,174.8,1500,1391,69,66
+2026-10-20,21,Vendor B,Annotation,25,24,180.8,1500,1433,71,70
+2026-10-21,21,Vendor B,Annotation,25,24,184.5,1500,1426,71,68
+2026-10-22,21,Vendor B,Annotation,25,23,177.0,1500,1379,68,65
+2026-10-23,21,Vendor B,Annotation,25,23,165.7,1500,1391,69,68
+2026-10-26,22,Vendor B,Annotation,25,24,185.6,1500,1480,74,72
+2026-10-27,22,Vendor B,Annotation,25,23,178.3,1500,1430,71,68
+2026-10-28,22,Vendor B,Annotation,25,24,186.5,1500,1507,75,70
+2026-10-29,22,Vendor B,Annotation,25,24,182.7,1500,1391,69,67
+2026-10-30,22,Vendor B,Annotation,25,24,183.5,1500,1428,71,70
+2026-11-02,23,Vendor B,Annotation,25,24,182.5,1500,1477,73,71
+2026-11-03,23,Vendor B,Annotation,25,23,175.0,1500,1333,66,65
+2026-11-04,23,Vendor B,Annotation,25,24,183.5,1500,1427,71,71
+2026-11-05,23,Vendor B,Annotation,25,24,181.6,1500,1485,74,72
+2026-11-06,23,Vendor B,Annotation,25,24,177.2,1500,1501,75,72
+2026-11-09,24,Vendor B,Annotation,25,24,181.4,1500,1469,73,72
+2026-11-10,24,Vendor B,Annotation,25,24,179.7,1500,1413,70,65
+2026-11-11,24,Vendor B,Annotation,25,23,178.2,1500,1454,72,71
+2026-11-12,24,Vendor B,Annotation,25,24,189.2,1500,1420,71,69
+2026-11-13,24,Vendor B,Annotation,25,24,177.3,1500,1448,72,68
+2026-11-16,25,Vendor B,Annotation,25,24,178.6,1500,1390,69,69
+2026-11-17,25,Vendor B,Annotation,25,24,175.0,1500,1459,72,68
+2026-11-18,25,Vendor B,Annotation,25,24,187.5,1500,1466,73,69
+2026-11-19,25,Vendor B,Annotation,25,24,182.6,1500,1446,72,68
+2026-11-20,25,Vendor B,Annotation,25,24,184.8,1500,1463,73,69
+2026-11-23,26,Vendor B,Annotation,25,23,172.0,1500,1422,71,68
+2026-11-24,26,Vendor B,Annotation,25,24,187.3,1500,1356,67,66
+2026-11-25,26,Vendor B,Annotation,25,24,179.6,1500,1396,69,69
+2026-11-26,26,Vendor B,Annotation,25,23,172.9,1500,1344,67,67
+2026-11-27,26,Vendor B,Annotation,25,25,189.8,1500,1447,72,69
+2026-06-01,1,Vendor B,Model evaluation,15,14,106.7,900,809,40,40
+2026-06-02,1,Vendor B,Model evaluation,15,14,104.3,900,817,40,39
+2026-06-03,1,Vendor B,Model evaluation,15,14,107.1,900,795,39,38
+2026-06-04,1,Vendor B,Model evaluation,15,14,108.9,900,809,40,40
+2026-06-05,1,Vendor B,Model evaluation,15,14,104.6,900,833,41,39
+2026-06-08,2,Vendor B,Model evaluation,15,15,114.7,900,897,44,43
+2026-06-09,2,Vendor B,Model evaluation,15,14,105.5,900,842,42,42
+2026-06-10,2,Vendor B,Model evaluation,15,15,108.3,900,905,45,44
+2026-06-11,2,Vendor B,Model evaluation,15,14,104.8,900,840,42,41
+2026-06-12,2,Vendor B,Model evaluation,15,14,107.0,900,820,41,41
+2026-06-15,3,Vendor B,Model evaluation,15,14,107.9,900,845,42,40
+2026-06-16,3,Vendor B,Model evaluation,15,14,107.3,900,837,41,37
+2026-06-17,3,Vendor B,Model evaluation,15,14,104.5,900,850,42,41
+2026-06-18,3,Vendor B,Model evaluation,15,15,113.7,900,870,43,43
+2026-06-19,3,Vendor B,Model evaluation,15,14,111.4,900,856,42,39
+2026-06-22,4,Vendor B,Model evaluation,15,14,106.3,900,823,41,38
+2026-06-23,4,Vendor B,Model evaluation,15,14,104.2,900,843,42,40
+2026-06-24,4,Vendor B,Model evaluation,15,14,108.0,900,774,38,37
+2026-06-25,4,Vendor B,Model evaluation,15,15,112.5,900,917,45,44
+2026-06-26,4,Vendor B,Model evaluation,15,15,112.6,900,926,46,45
+2026-06-29,5,Vendor B,Model evaluation,15,15,116.0,900,951,47,46
+2026-06-30,5,Vendor B,Model evaluation,15,14,108.2,900,852,42,41
+2026-07-01,5,Vendor B,Model evaluation,15,15,110.3,900,931,46,45
+2026-07-02,5,Vendor B,Model evaluation,15,14,108.0,900,827,41,39
+2026-07-03,5,Vendor B,Model evaluation,15,14,102.3,900,883,44,43
+2026-07-06,6,Vendor B,Model evaluation,15,14,105.9,900,864,43,40
+2026-07-07,6,Vendor B,Model evaluation,15,14,105.4,900,804,40,39
+2026-07-08,6,Vendor B,Model evaluation,15,14,102.8,900,839,41,40
+2026-07-09,6,Vendor B,Model evaluation,15,14,107.5,900,849,42,40
+2026-07-10,6,Vendor B,Model evaluation,15,15,116.3,900,897,44,43
+2026-07-13,7,Vendor B,Model evaluation,15,15,114.6,900,916,45,44
+2026-07-14,7,Vendor B,Model evaluation,15,14,108.6,900,861,43,43
+2026-07-15,7,Vendor B,Model evaluation,15,15,114.8,900,853,42,42
+2026-07-16,7,Vendor B,Model evaluation,15,14,105.0,900,875,43,43
+2026-07-17,7,Vendor B,Model evaluation,15,14,107.5,900,852,42,42
+2026-07-20,8,Vendor B,Model evaluation,15,15,113.2,900,901,45,42
+2026-07-21,8,Vendor B,Model evaluation,15,15,115.7,900,901,45,44
+2026-07-22,8,Vendor B,Model evaluation,15,14,106.9,900,895,44,43
+2026-07-23,8,Vendor B,Model evaluation,15,15,114.3,900,963,48,44
+2026-07-24,8,Vendor B,Model evaluation,15,14,105.4,900,846,42,40
+2026-07-27,9,Vendor B,Model evaluation,15,15,113.7,900,891,44,43
+2026-07-28,9,Vendor B,Model evaluation,15,14,104.5,900,816,40,40
+2026-07-29,9,Vendor B,Model evaluation,15,14,106.2,900,858,42,39
+2026-07-30,9,Vendor B,Model evaluation,15,14,108.1,900,848,42,40
+2026-07-31,9,Vendor B,Model evaluation,15,14,104.9,900,816,40,39
+2026-08-03,10,Vendor B,Model evaluation,15,15,117.7,900,975,48,44
+2026-08-04,10,Vendor B,Model evaluation,15,14,104.0,900,812,40,40
+2026-08-05,10,Vendor B,Model evaluation,15,14,106.5,900,852,42,42
+2026-08-06,10,Vendor B,Model evaluation,15,14,112.3,900,845,42,38
+2026-08-07,10,Vendor B,Model evaluation,15,14,106.4,900,836,41,40
+2026-08-10,11,Vendor B,Model evaluation,15,15,116.2,900,874,43,42
+2026-08-11,11,Vendor B,Model evaluation,15,14,101.2,900,835,41,40
+2026-08-12,11,Vendor B,Model evaluation,15,14,104.9,900,835,41,40
+2026-08-13,11,Vendor B,Model evaluation,15,15,113.1,900,887,44,44
+2026-08-14,11,Vendor B,Model evaluation,15,14,108.6,900,864,43,43
+2026-08-17,12,Vendor B,Model evaluation,15,14,106.4,900,840,42,40
+2026-08-18,12,Vendor B,Model evaluation,15,14,106.7,900,820,41,39
+2026-08-19,12,Vendor B,Model evaluation,15,14,107.1,900,843,42,40
+2026-08-20,12,Vendor B,Model evaluation,15,14,107.8,900,812,40,38
+2026-08-21,12,Vendor B,Model evaluation,15,14,103.5,900,839,41,41
+2026-08-24,13,Vendor B,Model evaluation,15,14,109.8,900,819,40,39
+2026-08-25,13,Vendor B,Model evaluation,15,15,112.1,900,857,42,42
+2026-08-26,13,Vendor B,Model evaluation,15,15,110.9,900,897,44,43
+2026-08-27,13,Vendor B,Model evaluation,15,15,110.5,900,908,45,44
+2026-08-28,13,Vendor B,Model evaluation,15,15,106.9,900,878,43,43
+2026-08-31,14,Vendor B,Model evaluation,15,15,116.4,900,916,45,44
+2026-09-01,14,Vendor B,Model evaluation,15,14,107.6,900,812,40,40
+2026-09-02,14,Vendor B,Model evaluation,15,14,97.8,900,807,40,39
+2026-09-03,14,Vendor B,Model evaluation,15,14,109.9,900,840,42,42
+2026-09-04,14,Vendor B,Model evaluation,15,15,115.1,900,918,45,44
+2026-09-07,15,Vendor B,Model evaluation,15,14,107.7,900,868,43,43
+2026-09-08,15,Vendor B,Model evaluation,15,15,116.8,900,969,48,48
+2026-09-09,15,Vendor B,Model evaluation,15,14,105.0,900,817,40,38
+2026-09-10,15,Vendor B,Model evaluation,15,14,105.0,900,888,44,40
+2026-09-11,15,Vendor B,Model evaluation,15,14,108.7,900,847,42,40
+2026-09-14,16,Vendor B,Model evaluation,15,15,115.1,900,892,44,43
+2026-09-15,16,Vendor B,Model evaluation,15,14,107.6,900,871,43,43
+2026-09-16,16,Vendor B,Model evaluation,15,14,107.8,900,784,39,39
+2026-09-17,16,Vendor B,Model evaluation,15,15,111.3,900,858,42,42
+2026-09-18,16,Vendor B,Model evaluation,15,14,106.6,900,909,45,43
+2026-09-21,17,Vendor B,Model evaluation,15,15,118.4,900,894,44,44
+2026-09-22,17,Vendor B,Model evaluation,15,15,111.1,900,895,44,44
+2026-09-23,17,Vendor B,Model evaluation,15,15,116.0,900,916,45,42
+2026-09-24,17,Vendor B,Model evaluation,15,14,100.3,900,843,42,41
+2026-09-25,17,Vendor B,Model evaluation,15,15,118.7,900,873,43,42
+2026-09-28,18,Vendor B,Model evaluation,15,15,118.4,900,930,46,46
+2026-09-29,18,Vendor B,Model evaluation,15,15,110.7,900,893,44,44
+2026-09-30,18,Vendor B,Model evaluation,15,14,99.6,900,852,42,40
+2026-10-01,18,Vendor B,Model evaluation,15,14,105.6,900,859,42,41
+2026-10-02,18,Vendor B,Model evaluation,15,15,112.2,900,856,42,41
+2026-10-05,19,Vendor B,Model evaluation,15,14,100.9,900,857,42,40
+2026-10-06,19,Vendor B,Model evaluation,15,14,103.2,900,828,41,40
+2026-10-07,19,Vendor B,Model evaluation,15,15,112.7,900,926,46,44
+2026-10-08,19,Vendor B,Model evaluation,15,14,101.8,900,847,42,39
+2026-10-09,19,Vendor B,Model evaluation,15,14,103.9,900,879,43,41
+2026-10-12,20,Vendor B,Model evaluation,15,15,118.1,900,879,43,42
+2026-10-13,20,Vendor B,Model evaluation,15,14,101.2,900,832,41,41
+2026-10-14,20,Vendor B,Model evaluation,15,14,109.6,900,893,44,43
+2026-10-15,20,Vendor B,Model evaluation,15,15,109.4,900,927,46,45
+2026-10-16,20,Vendor B,Model evaluation,15,14,103.7,900,815,40,40
+2026-10-19,21,Vendor B,Model evaluation,15,14,106.6,900,854,42,42
+2026-10-20,21,Vendor B,Model evaluation,15,15,121.8,900,889,44,40
+2026-10-21,21,Vendor B,Model evaluation,15,15,112.4,900,889,44,41
+2026-10-22,21,Vendor B,Model evaluation,15,14,106.7,900,865,43,43
+2026-10-23,21,Vendor B,Model evaluation,15,14,102.9,900,806,40,40
+2026-10-26,22,Vendor B,Model evaluation,15,14,104.2,900,828,41,41
+2026-10-27,22,Vendor B,Model evaluation,15,14,105.1,900,829,41,38
+2026-10-28,22,Vendor B,Model evaluation,15,14,106.5,900,788,39,38
+2026-10-29,22,Vendor B,Model evaluation,15,14,111.5,900,817,40,39
+2026-10-30,22,Vendor B,Model evaluation,15,14,106.1,900,842,42,42
+2026-11-02,23,Vendor B,Model evaluation,15,14,108.7,900,822,41,41
+2026-11-03,23,Vendor B,Model evaluation,15,15,120.6,900,896,44,43
+2026-11-04,23,Vendor B,Model evaluation,15,15,115.7,900,906,45,45
+2026-11-05,23,Vendor B,Model evaluation,15,15,116.8,900,941,47,46
+2026-11-06,23,Vendor B,Model evaluation,15,14,104.7,900,883,44,39
+2026-11-09,24,Vendor B,Model evaluation,15,14,104.8,900,840,42,41
+2026-11-10,24,Vendor B,Model evaluation,15,14,105.8,900,884,44,42
+2026-11-11,24,Vendor B,Model evaluation,15,15,116.0,900,898,44,43
+2026-11-12,24,Vendor B,Model evaluation,15,14,109.6,900,853,42,39
+2026-11-13,24,Vendor B,Model evaluation,15,14,109.3,900,818,40,39
+2026-11-16,25,Vendor B,Model evaluation,15,15,115.4,900,911,45,44
+2026-11-17,25,Vendor B,Model evaluation,15,14,105.0,900,832,41,41
+2026-11-18,25,Vendor B,Model evaluation,15,15,109.0,900,897,44,43
+2026-11-19,25,Vendor B,Model evaluation,15,14,105.3,900,787,39,37
+2026-11-20,25,Vendor B,Model evaluation,15,15,115.1,900,901,45,45
+2026-11-23,26,Vendor B,Model evaluation,15,15,111.2,900,905,45,44
+2026-11-24,26,Vendor B,Model evaluation,15,15,120.8,900,917,45,43
+2026-11-25,26,Vendor B,Model evaluation,15,14,107.5,900,819,40,40
+2026-11-26,26,Vendor B,Model evaluation,15,15,111.0,900,926,46,45
+2026-11-27,26,Vendor B,Model evaluation,15,15,117.0,900,902,45,43
+2026-06-01,1,Vendor C,Annotation,30,29,215.6,1800,1852,92,88
+2026-06-02,1,Vendor C,Annotation,30,28,208.2,1800,1742,87,85
+2026-06-03,1,Vendor C,Annotation,30,29,217.2,1800,1813,90,88
+2026-06-04,1,Vendor C,Annotation,30,29,215.2,1800,1688,84,84
+2026-06-05,1,Vendor C,Annotation,30,28,203.5,1800,1721,86,84
+2026-06-08,2,Vendor C,Annotation,30,28,209.0,1800,1679,83,80
+2026-06-09,2,Vendor C,Annotation,30,30,223.9,1800,1763,88,88
+2026-06-10,2,Vendor C,Annotation,30,29,219.5,1800,1810,90,88
+2026-06-11,2,Vendor C,Annotation,30,29,220.9,1800,1688,84,80
+2026-06-12,2,Vendor C,Annotation,30,29,227.4,1800,1722,86,82
+2026-06-15,3,Vendor C,Annotation,30,29,223.8,1800,1735,86,82
+2026-06-16,3,Vendor C,Annotation,30,29,219.5,1800,1825,91,88
+2026-06-17,3,Vendor C,Annotation,30,30,221.7,1800,1697,84,83
+2026-06-18,3,Vendor C,Annotation,30,29,217.0,1800,1753,87,84
+2026-06-19,3,Vendor C,Annotation,30,29,214.6,1800,1703,85,82
+2026-06-22,4,Vendor C,Annotation,30,29,221.1,1800,1719,85,85
+2026-06-23,4,Vendor C,Annotation,30,29,224.4,1800,1814,90,88
+2026-06-24,4,Vendor C,Annotation,30,29,222.5,1800,1821,91,91
+2026-06-25,4,Vendor C,Annotation,30,29,227.6,1800,1728,86,83
+2026-06-26,4,Vendor C,Annotation,30,28,213.6,1800,1591,79,78
+2026-06-29,5,Vendor C,Annotation,30,28,205.6,1800,1627,81,78
+2026-06-30,5,Vendor C,Annotation,30,29,225.9,1800,1765,88,85
+2026-07-01,5,Vendor C,Annotation,30,28,217.6,1800,1623,81,77
+2026-07-02,5,Vendor C,Annotation,30,29,219.4,1800,1760,88,86
+2026-07-03,5,Vendor C,Annotation,30,29,220.1,1800,1776,88,86
+2026-07-06,6,Vendor C,Annotation,30,29,220.8,1800,1745,87,86
+2026-07-07,6,Vendor C,Annotation,30,28,213.8,1800,1745,87,83
+2026-07-08,6,Vendor C,Annotation,30,29,218.2,1800,1692,84,80
+2026-07-09,6,Vendor C,Annotation,30,28,206.3,1800,1614,80,79
+2026-07-10,6,Vendor C,Annotation,30,29,218.1,1800,1690,84,76
+2026-07-13,7,Vendor C,Annotation,30,29,215.5,1800,1773,88,86
+2026-07-14,7,Vendor C,Annotation,30,29,227.1,1800,1794,89,89
+2026-07-15,7,Vendor C,Annotation,30,29,222.7,1800,1719,85,83
+2026-07-16,7,Vendor C,Annotation,30,29,213.5,1800,1773,88,85
+2026-07-17,7,Vendor C,Annotation,30,29,216.4,1800,1655,82,80
+2026-07-20,8,Vendor C,Annotation,30,29,216.4,1800,1644,82,81
+2026-07-21,8,Vendor C,Annotation,30,29,226.0,1800,1770,88,85
+2026-07-22,8,Vendor C,Annotation,30,29,235.7,1800,1769,88,86
+2026-07-23,8,Vendor C,Annotation,30,28,221.2,1800,1646,82,81
+2026-07-24,8,Vendor C,Annotation,30,29,220.9,1800,1740,87,85
+2026-07-27,9,Vendor C,Annotation,30,29,229.0,1800,1734,86,83
+2026-07-28,9,Vendor C,Annotation,30,29,224.3,1800,1769,88,86
+2026-07-29,9,Vendor C,Annotation,30,29,218.9,1800,1790,89,87
+2026-07-30,9,Vendor C,Annotation,30,28,213.4,1800,1766,88,88
+2026-07-31,9,Vendor C,Annotation,30,28,209.2,1800,1661,83,81
+2026-08-03,10,Vendor C,Annotation,30,29,217.3,1800,1663,83,82
+2026-08-04,10,Vendor C,Annotation,30,29,211.5,1800,1755,87,87
+2026-08-05,10,Vendor C,Annotation,30,29,219.7,1800,1836,91,89
+2026-08-06,10,Vendor C,Annotation,30,30,222.5,1800,1852,92,90
+2026-08-07,10,Vendor C,Annotation,30,29,219.8,1800,1768,88,81
+2026-08-10,11,Vendor C,Annotation,30,29,219.4,1800,1797,89,85
+2026-08-11,11,Vendor C,Annotation,30,29,214.3,1800,1710,85,82
+2026-08-12,11,Vendor C,Annotation,30,29,219.5,1800,1814,90,90
+2026-08-13,11,Vendor C,Annotation,30,28,221.6,1800,1676,83,80
+2026-08-14,11,Vendor C,Annotation,30,28,204.6,1800,1711,85,83
+2026-08-17,12,Vendor C,Annotation,30,28,205.8,1800,1705,85,82
+2026-08-18,12,Vendor C,Annotation,30,29,209.7,1800,1704,85,83
+2026-08-19,12,Vendor C,Annotation,30,29,207.4,1800,1670,83,82
+2026-08-20,12,Vendor C,Annotation,30,29,222.2,1800,1786,89,84
+2026-08-21,12,Vendor C,Annotation,30,29,222.2,1800,1766,88,83
+2026-08-24,13,Vendor C,Annotation,30,29,215.7,1800,1762,88,87
+2026-08-25,13,Vendor C,Annotation,30,29,216.6,1800,1705,85,82
+2026-08-26,13,Vendor C,Annotation,30,29,215.4,1800,1782,89,86
+2026-08-27,13,Vendor C,Annotation,30,29,217.3,1800,1718,85,80
+2026-08-28,13,Vendor C,Annotation,30,29,213.4,1800,1768,88,84
+2026-08-31,14,Vendor C,Annotation,30,29,207.4,1800,1758,87,80
+2026-09-01,14,Vendor C,Annotation,30,30,221.9,1800,1849,92,86
+2026-09-02,14,Vendor C,Annotation,30,28,209.2,1800,1645,82,75
+2026-09-03,14,Vendor C,Annotation,30,29,212.6,1800,1723,86,72
+2026-09-04,14,Vendor C,Annotation,30,29,226.5,1800,1700,85,74
+2026-09-07,15,Vendor C,Annotation,30,29,218.1,1800,1700,85,82
+2026-09-08,15,Vendor C,Annotation,30,29,218.7,1800,1733,86,77
+2026-09-09,15,Vendor C,Annotation,30,29,224.6,1800,1801,90,83
+2026-09-10,15,Vendor C,Annotation,30,29,205.8,1800,1628,81,75
+2026-09-11,15,Vendor C,Annotation,30,29,221.5,1800,1841,92,84
+2026-09-14,16,Vendor C,Annotation,30,29,216.1,1800,1741,87,72
+2026-09-15,16,Vendor C,Annotation,30,28,224.2,1800,1678,83,75
+2026-09-16,16,Vendor C,Annotation,30,29,217.0,1800,1746,87,78
+2026-09-17,16,Vendor C,Annotation,30,28,208.4,1800,1673,83,77
+2026-09-18,16,Vendor C,Annotation,30,29,229.4,1800,1729,86,78
+2026-09-21,17,Vendor C,Annotation,30,29,221.6,1800,1822,91,83
+2026-09-22,17,Vendor C,Annotation,30,29,229.8,1800,1736,86,80
+2026-09-23,17,Vendor C,Annotation,30,28,206.0,1800,1797,89,87
+2026-09-24,17,Vendor C,Annotation,30,29,224.4,1800,1842,92,79
+2026-09-25,17,Vendor C,Annotation,30,29,209.0,1800,1795,89,83
+2026-09-28,18,Vendor C,Annotation,30,30,225.9,1800,1777,88,86
+2026-09-29,18,Vendor C,Annotation,30,29,216.7,1800,1795,89,85
+2026-09-30,18,Vendor C,Annotation,30,29,208.5,1800,1676,83,83
+2026-10-01,18,Vendor C,Annotation,30,28,211.8,1800,1680,84,83
+2026-10-02,18,Vendor C,Annotation,30,28,214.3,1800,1674,83,82
+2026-10-05,19,Vendor C,Annotation,30,29,226.7,1800,1765,88,87
+2026-10-06,19,Vendor C,Annotation,30,28,212.4,1800,1743,87,86
+2026-10-07,19,Vendor C,Annotation,30,29,221.6,1800,1720,86,85
+2026-10-08,19,Vendor C,Annotation,30,29,228.7,1800,1791,89,86
+2026-10-09,19,Vendor C,Annotation,30,29,217.8,1800,1680,84,79
+2026-10-12,20,Vendor C,Annotation,30,28,211.0,1800,1739,86,82
+2026-10-13,20,Vendor C,Annotation,30,29,218.7,1800,1740,87,86
+2026-10-14,20,Vendor C,Annotation,30,30,222.9,1800,1846,92,89
+2026-10-15,20,Vendor C,Annotation,30,29,227.8,1800,1695,84,81
+2026-10-16,20,Vendor C,Annotation,30,28,218.7,1800,1656,82,81
+2026-10-19,21,Vendor C,Annotation,30,29,217.7,1800,1778,88,82
+2026-10-20,21,Vendor C,Annotation,30,29,226.0,1800,1804,90,89
+2026-10-21,21,Vendor C,Annotation,30,28,223.0,1800,1622,81,79
+2026-10-22,21,Vendor C,Annotation,30,30,231.5,1800,1745,87,82
+2026-10-23,21,Vendor C,Annotation,30,29,220.0,1800,1742,87,86
+2026-10-26,22,Vendor C,Annotation,30,28,208.2,1800,1691,84,82
+2026-10-27,22,Vendor C,Annotation,30,29,222.1,1800,1779,88,88
+2026-10-28,22,Vendor C,Annotation,30,28,205.8,1800,1696,84,82
+2026-10-29,22,Vendor C,Annotation,30,29,221.8,1800,1769,88,83
+2026-10-30,22,Vendor C,Annotation,30,28,214.9,1800,1713,85,85
+2026-11-02,23,Vendor C,Annotation,30,29,217.3,1800,1681,84,82
+2026-11-03,23,Vendor C,Annotation,30,29,231.8,1800,1730,86,86
+2026-11-04,23,Vendor C,Annotation,30,29,218.1,1800,1759,87,84
+2026-11-05,23,Vendor C,Annotation,30,30,229.4,1800,1814,90,88
+2026-11-06,23,Vendor C,Annotation,30,29,216.9,1800,1699,84,83
+2026-11-09,24,Vendor C,Annotation,30,28,208.9,1800,1677,83,82
+2026-11-10,24,Vendor C,Annotation,30,29,216.7,1800,1757,87,82
+2026-11-11,24,Vendor C,Annotation,30,28,206.1,1800,1733,86,83
+2026-11-12,24,Vendor C,Annotation,30,29,224.9,1800,1648,82,81
+2026-11-13,24,Vendor C,Annotation,30,29,222.6,1800,1688,84,82
+2026-11-16,25,Vendor C,Annotation,30,29,224.4,1800,1668,83,82
+2026-11-17,25,Vendor C,Annotation,30,29,212.5,1800,1665,83,79
+2026-11-18,25,Vendor C,Annotation,30,28,212.2,1800,1733,86,82
+2026-11-19,25,Vendor C,Annotation,30,29,218.0,1800,1710,85,83
+2026-11-20,25,Vendor C,Annotation,30,29,222.9,1800,1722,86,85
+2026-11-23,26,Vendor C,Annotation,30,29,217.2,1800,1742,87,85
+2026-11-24,26,Vendor C,Annotation,30,28,218.5,1800,1703,85,82
+2026-11-25,26,Vendor C,Annotation,30,30,234.0,1800,1877,93,91
+2026-11-26,26,Vendor C,Annotation,30,28,214.2,1800,1650,82,80
+2026-11-27,26,Vendor C,Annotation,30,29,212.0,1800,1716,85,85
+2026-06-01,1,Vendor C,Model evaluation,18,18,135.1,1080,1097,54,54
+2026-06-02,1,Vendor C,Model evaluation,18,18,132.7,1080,1116,55,54
+2026-06-03,1,Vendor C,Model evaluation,18,17,130.8,1080,1030,51,49
+2026-06-04,1,Vendor C,Model evaluation,18,18,137.5,1080,1117,55,54
+2026-06-05,1,Vendor C,Model evaluation,18,18,135.5,1080,1091,54,53
+2026-06-08,2,Vendor C,Model evaluation,18,17,128.1,1080,1023,51,49
+2026-06-09,2,Vendor C,Model evaluation,18,18,135.0,1080,1092,54,52
+2026-06-10,2,Vendor C,Model evaluation,18,17,126.4,1080,1053,52,51
+2026-06-11,2,Vendor C,Model evaluation,18,17,122.7,1080,985,49,48
+2026-06-12,2,Vendor C,Model evaluation,18,17,127.8,1080,1073,53,51
+2026-06-15,3,Vendor C,Model evaluation,18,18,134.1,1080,1112,55,54
+2026-06-16,3,Vendor C,Model evaluation,18,17,125.7,1080,1013,50,49
+2026-06-17,3,Vendor C,Model evaluation,18,17,127.2,1080,1038,51,50
+2026-06-18,3,Vendor C,Model evaluation,18,17,129.7,1080,1036,51,49
+2026-06-19,3,Vendor C,Model evaluation,18,18,147.9,1080,1096,54,54
+2026-06-22,4,Vendor C,Model evaluation,18,17,127.7,1080,1004,50,50
+2026-06-23,4,Vendor C,Model evaluation,18,17,132.9,1080,1046,52,50
+2026-06-24,4,Vendor C,Model evaluation,18,18,139.6,1080,1027,51,49
+2026-06-25,4,Vendor C,Model evaluation,18,17,132.3,1080,1028,51,48
+2026-06-26,4,Vendor C,Model evaluation,18,17,128.3,1080,1020,51,51
+2026-06-29,5,Vendor C,Model evaluation,18,17,129.4,1080,1011,50,49
+2026-06-30,5,Vendor C,Model evaluation,18,17,123.7,1080,1009,50,48
+2026-07-01,5,Vendor C,Model evaluation,18,17,124.2,1080,1012,50,50
+2026-07-02,5,Vendor C,Model evaluation,18,17,126.1,1080,1021,51,49
+2026-07-03,5,Vendor C,Model evaluation,18,17,128.0,1080,937,46,45
+2026-07-06,6,Vendor C,Model evaluation,18,17,129.8,1080,1018,50,49
+2026-07-07,6,Vendor C,Model evaluation,18,17,130.9,1080,980,49,48
+2026-07-08,6,Vendor C,Model evaluation,18,17,129.6,1080,1012,50,48
+2026-07-09,6,Vendor C,Model evaluation,18,17,129.2,1080,1001,50,48
+2026-07-10,6,Vendor C,Model evaluation,18,17,128.3,1080,1026,51,50
+2026-07-13,7,Vendor C,Model evaluation,18,17,129.0,1080,1033,51,49
+2026-07-14,7,Vendor C,Model evaluation,18,17,127.5,1080,987,49,47
+2026-07-15,7,Vendor C,Model evaluation,18,17,131.2,1080,1038,51,50
+2026-07-16,7,Vendor C,Model evaluation,18,17,127.5,1080,1032,51,50
+2026-07-17,7,Vendor C,Model evaluation,18,18,131.3,1080,1039,51,49
+2026-07-20,8,Vendor C,Model evaluation,18,17,134.9,1080,1035,51,48
+2026-07-21,8,Vendor C,Model evaluation,18,17,129.6,1080,1009,50,47
+2026-07-22,8,Vendor C,Model evaluation,18,17,132.4,1080,1024,51,51
+2026-07-23,8,Vendor C,Model evaluation,18,17,132.8,1080,990,49,48
+2026-07-24,8,Vendor C,Model evaluation,18,17,131.0,1080,1077,53,49
+2026-07-27,9,Vendor C,Model evaluation,18,18,135.6,1080,1083,54,53
+2026-07-28,9,Vendor C,Model evaluation,18,17,129.5,1080,1011,50,50
+2026-07-29,9,Vendor C,Model evaluation,18,17,129.4,1080,1008,50,50
+2026-07-30,9,Vendor C,Model evaluation,18,17,132.5,1080,1003,50,49
+2026-07-31,9,Vendor C,Model evaluation,18,17,135.8,1080,1042,52,51
+2026-08-03,10,Vendor C,Model evaluation,18,17,126.0,1080,1013,50,48
+2026-08-04,10,Vendor C,Model evaluation,18,17,124.7,1080,977,48,43
+2026-08-05,10,Vendor C,Model evaluation,18,18,130.0,1080,1126,56,55
+2026-08-06,10,Vendor C,Model evaluation,18,17,132.9,1080,1036,51,47
+2026-08-07,10,Vendor C,Model evaluation,18,17,128.4,1080,1054,52,49
+2026-08-10,11,Vendor C,Model evaluation,18,18,140.3,1080,1122,56,55
+2026-08-11,11,Vendor C,Model evaluation,18,17,130.1,1080,1022,51,50
+2026-08-12,11,Vendor C,Model evaluation,18,17,128.2,1080,1027,51,51
+2026-08-13,11,Vendor C,Model evaluation,18,18,140.7,1080,1072,53,52
+2026-08-14,11,Vendor C,Model evaluation,18,18,139.1,1080,1041,52,51
+2026-08-17,12,Vendor C,Model evaluation,18,17,130.7,1080,1036,51,48
+2026-08-18,12,Vendor C,Model evaluation,18,17,127.1,1080,1052,52,51
+2026-08-19,12,Vendor C,Model evaluation,18,17,129.0,1080,1020,51,48
+2026-08-20,12,Vendor C,Model evaluation,18,17,128.1,1080,971,48,47
+2026-08-21,12,Vendor C,Model evaluation,18,17,124.7,1080,972,48,46
+2026-08-24,13,Vendor C,Model evaluation,18,17,133.6,1080,1030,51,47
+2026-08-25,13,Vendor C,Model evaluation,18,18,135.6,1080,1107,55,53
+2026-08-26,13,Vendor C,Model evaluation,18,17,128.7,1080,1032,51,51
+2026-08-27,13,Vendor C,Model evaluation,18,18,140.6,1080,1055,52,51
+2026-08-28,13,Vendor C,Model evaluation,18,17,132.7,1080,967,48,47
+2026-08-31,14,Vendor C,Model evaluation,18,17,130.6,1080,1037,51,49
+2026-09-01,14,Vendor C,Model evaluation,18,17,124.9,1080,1014,50,44
+2026-09-02,14,Vendor C,Model evaluation,18,17,125.2,1080,1035,51,48
+2026-09-03,14,Vendor C,Model evaluation,18,17,130.4,1080,1017,50,47
+2026-09-04,14,Vendor C,Model evaluation,18,17,129.8,1080,1037,51,47
+2026-09-07,15,Vendor C,Model evaluation,18,18,137.1,1080,1078,53,49
+2026-09-08,15,Vendor C,Model evaluation,18,17,129.9,1080,995,49,42
+2026-09-09,15,Vendor C,Model evaluation,18,18,143.3,1080,1094,54,48
+2026-09-10,15,Vendor C,Model evaluation,18,17,127.3,1080,965,48,47
+2026-09-11,15,Vendor C,Model evaluation,18,18,131.8,1080,1127,56,54
+2026-09-14,16,Vendor C,Model evaluation,18,17,134.2,1080,1044,52,48
+2026-09-15,16,Vendor C,Model evaluation,18,17,127.2,1080,1005,50,45
+2026-09-16,16,Vendor C,Model evaluation,18,18,134.3,1080,1091,54,48
+2026-09-17,16,Vendor C,Model evaluation,18,17,126.2,1080,1052,52,42
+2026-09-18,16,Vendor C,Model evaluation,18,17,126.1,1080,1057,52,46
+2026-09-21,17,Vendor C,Model evaluation,18,18,134.4,1080,1075,53,46
+2026-09-22,17,Vendor C,Model evaluation,18,17,133.7,1080,1027,51,48
+2026-09-23,17,Vendor C,Model evaluation,18,18,136.5,1080,1059,52,47
+2026-09-24,17,Vendor C,Model evaluation,18,18,135.4,1080,1124,56,50
+2026-09-25,17,Vendor C,Model evaluation,18,17,132.1,1080,1042,52,45
+2026-09-28,18,Vendor C,Model evaluation,18,17,135.7,1080,992,49,46
+2026-09-29,18,Vendor C,Model evaluation,18,17,127.7,1080,1029,51,50
+2026-09-30,18,Vendor C,Model evaluation,18,17,125.5,1080,966,48,47
+2026-10-01,18,Vendor C,Model evaluation,18,17,131.1,1080,960,48,48
+2026-10-02,18,Vendor C,Model evaluation,18,17,131.3,1080,998,49,48
+2026-10-05,19,Vendor C,Model evaluation,18,17,129.7,1080,1006,50,48
+2026-10-06,19,Vendor C,Model evaluation,18,17,130.7,1080,1100,55,55
+2026-10-07,19,Vendor C,Model evaluation,18,17,122.6,1080,979,48,45
+2026-10-08,19,Vendor C,Model evaluation,18,17,128.6,1080,987,49,49
+2026-10-09,19,Vendor C,Model evaluation,18,17,126.7,1080,996,49,49
+2026-10-12,20,Vendor C,Model evaluation,18,17,131.2,1080,1015,50,48
+2026-10-13,20,Vendor C,Model evaluation,18,17,128.7,1080,1022,51,50
+2026-10-14,20,Vendor C,Model evaluation,18,17,130.7,1080,1033,51,49
+2026-10-15,20,Vendor C,Model evaluation,18,17,132.4,1080,1047,52,50
+2026-10-16,20,Vendor C,Model evaluation,18,17,131.4,1080,1028,51,50
+2026-10-19,21,Vendor C,Model evaluation,18,17,138.9,1080,1008,50,49
+2026-10-20,21,Vendor C,Model evaluation,18,17,134.5,1080,999,49,48
+2026-10-21,21,Vendor C,Model evaluation,18,17,123.4,1080,1039,51,51
+2026-10-22,21,Vendor C,Model evaluation,18,17,132.3,1080,997,49,49
+2026-10-23,21,Vendor C,Model evaluation,18,17,128.6,1080,1043,52,50
+2026-10-26,22,Vendor C,Model evaluation,18,17,124.9,1080,1032,51,50
+2026-10-27,22,Vendor C,Model evaluation,18,17,130.2,1080,1038,51,49
+2026-10-28,22,Vendor C,Model evaluation,18,18,138.4,1080,1110,55,55
+2026-10-29,22,Vendor C,Model evaluation,18,17,130.6,1080,1036,51,48
+2026-10-30,22,Vendor C,Model evaluation,18,17,130.8,1080,1017,50,48
+2026-11-02,23,Vendor C,Model evaluation,18,17,126.0,1080,1061,53,48
+2026-11-03,23,Vendor C,Model evaluation,18,17,129.3,1080,1074,53,52
+2026-11-04,23,Vendor C,Model evaluation,18,18,135.5,1080,1103,55,50
+2026-11-05,23,Vendor C,Model evaluation,18,17,123.6,1080,987,49,49
+2026-11-06,23,Vendor C,Model evaluation,18,17,126.7,1080,1013,50,47
+2026-11-09,24,Vendor C,Model evaluation,18,17,126.4,1080,1024,51,51
+2026-11-10,24,Vendor C,Model evaluation,18,17,128.2,1080,1003,50,49
+2026-11-11,24,Vendor C,Model evaluation,18,17,126.7,1080,1018,50,48
+2026-11-12,24,Vendor C,Model evaluation,18,17,132.5,1080,1057,52,51
+2026-11-13,24,Vendor C,Model evaluation,18,17,128.3,1080,1046,52,51
+2026-11-16,25,Vendor C,Model evaluation,18,17,125.9,1080,1085,54,53
+2026-11-17,25,Vendor C,Model evaluation,18,18,137.8,1080,1098,54,51
+2026-11-18,25,Vendor C,Model evaluation,18,17,124.5,1080,1017,50,49
+2026-11-19,25,Vendor C,Model evaluation,18,17,121.3,1080,1017,50,50
+2026-11-20,25,Vendor C,Model evaluation,18,17,131.2,1080,997,49,48
+2026-11-23,26,Vendor C,Model evaluation,18,17,122.8,1080,984,49,48
+2026-11-24,26,Vendor C,Model evaluation,18,17,125.1,1080,1041,52,52
+2026-11-25,26,Vendor C,Model evaluation,18,17,125.5,1080,1032,51,50
+2026-11-26,26,Vendor C,Model evaluation,18,17,129.3,1080,988,49,48
+2026-11-27,26,Vendor C,Model evaluation,18,17,130.6,1080,985,49,46
+2026-06-01,1,Vendor D,Annotation,15,14,105.0,900,875,43,43
+2026-06-02,1,Vendor D,Annotation,15,14,106.6,900,815,40,40
+2026-06-03,1,Vendor D,Annotation,15,14,103.0,900,804,40,40
+2026-06-04,1,Vendor D,Annotation,15,15,109.2,900,863,43,41
+2026-06-05,1,Vendor D,Annotation,15,14,108.2,900,856,42,42
+2026-06-08,2,Vendor D,Annotation,15,14,113.2,900,799,39,38
+2026-06-09,2,Vendor D,Annotation,15,14,110.2,900,901,45,45
+2026-06-10,2,Vendor D,Annotation,15,14,105.7,900,832,41,41
+2026-06-11,2,Vendor D,Annotation,15,14,107.3,900,832,41,40
+2026-06-12,2,Vendor D,Annotation,15,14,108.9,900,859,42,42
+2026-06-15,3,Vendor D,Annotation,15,14,103.4,900,859,42,40
+2026-06-16,3,Vendor D,Annotation,15,14,107.0,900,870,43,42
+2026-06-17,3,Vendor D,Annotation,15,15,114.3,900,891,44,44
+2026-06-18,3,Vendor D,Annotation,15,15,113.8,900,935,46,44
+2026-06-19,3,Vendor D,Annotation,15,14,104.4,900,900,45,45
+2026-06-22,4,Vendor D,Annotation,15,14,100.8,900,820,41,41
+2026-06-23,4,Vendor D,Annotation,15,14,110.1,900,873,43,41
+2026-06-24,4,Vendor D,Annotation,15,14,104.1,900,814,40,40
+2026-06-25,4,Vendor D,Annotation,15,14,102.0,900,845,42,41
+2026-06-26,4,Vendor D,Annotation,15,14,107.2,900,847,42,41
+2026-06-29,5,Vendor D,Annotation,15,15,115.0,900,893,44,43
+2026-06-30,5,Vendor D,Annotation,15,14,104.7,900,811,40,39
+2026-07-01,5,Vendor D,Annotation,15,14,107.2,900,813,40,39
+2026-07-02,5,Vendor D,Annotation,15,15,112.0,900,927,46,44
+2026-07-03,5,Vendor D,Annotation,15,14,107.1,900,862,43,42
+2026-07-06,6,Vendor D,Annotation,15,15,113.1,900,891,44,43
+2026-07-07,6,Vendor D,Annotation,15,15,115.1,900,906,45,44
+2026-07-08,6,Vendor D,Annotation,15,14,106.1,900,878,43,42
+2026-07-09,6,Vendor D,Annotation,15,14,106.9,900,849,42,40
+2026-07-10,6,Vendor D,Annotation,15,14,103.7,900,823,41,39
+2026-07-13,7,Vendor D,Annotation,15,14,103.0,900,828,41,41
+2026-07-14,7,Vendor D,Annotation,15,14,106.9,900,895,44,43
+2026-07-15,7,Vendor D,Annotation,15,14,106.7,900,836,41,39
+2026-07-16,7,Vendor D,Annotation,15,14,106.0,900,835,41,41
+2026-07-17,7,Vendor D,Annotation,15,14,108.9,900,837,41,40
+2026-07-20,8,Vendor D,Annotation,15,15,115.1,900,923,46,45
+2026-07-21,8,Vendor D,Annotation,15,14,107.1,900,866,43,43
+2026-07-22,8,Vendor D,Annotation,15,14,107.6,900,819,40,39
+2026-07-23,8,Vendor D,Annotation,15,14,105.8,900,836,41,40
+2026-07-24,8,Vendor D,Annotation,15,14,104.1,900,774,38,36
+2026-07-27,9,Vendor D,Annotation,15,14,109.5,900,861,43,41
+2026-07-28,9,Vendor D,Annotation,15,15,113.9,900,877,43,40
+2026-07-29,9,Vendor D,Annotation,15,15,120.8,900,901,45,44
+2026-07-30,9,Vendor D,Annotation,15,15,108.7,900,914,45,45
+2026-07-31,9,Vendor D,Annotation,15,14,108.0,900,844,42,42
+2026-08-03,10,Vendor D,Annotation,15,14,108.6,900,779,38,37
+2026-08-04,10,Vendor D,Annotation,15,14,108.0,900,854,42,42
+2026-08-05,10,Vendor D,Annotation,15,14,104.7,900,868,43,42
+2026-08-06,10,Vendor D,Annotation,15,14,104.6,900,858,42,41
+2026-08-07,10,Vendor D,Annotation,15,15,113.7,900,927,46,46
+2026-08-10,11,Vendor D,Annotation,15,14,109.2,900,820,41,41
+2026-08-11,11,Vendor D,Annotation,15,14,104.7,900,874,43,43
+2026-08-12,11,Vendor D,Annotation,15,14,106.0,900,927,46,45
+2026-08-13,11,Vendor D,Annotation,15,15,108.5,900,902,45,45
+2026-08-14,11,Vendor D,Annotation,15,14,105.3,900,876,43,43
+2026-08-17,12,Vendor D,Annotation,15,14,104.8,900,849,42,42
+2026-08-18,12,Vendor D,Annotation,15,15,110.0,900,864,43,41
+2026-08-19,12,Vendor D,Annotation,15,14,107.3,900,811,40,39
+2026-08-20,12,Vendor D,Annotation,15,15,117.2,900,916,45,40
+2026-08-21,12,Vendor D,Annotation,15,14,104.3,900,813,40,40
+2026-08-24,13,Vendor D,Annotation,15,14,100.5,900,820,41,41
+2026-08-25,13,Vendor D,Annotation,15,14,113.0,900,839,41,41
+2026-08-26,13,Vendor D,Annotation,15,14,104.4,900,893,44,44
+2026-08-27,13,Vendor D,Annotation,15,15,111.0,900,934,46,45
+2026-08-28,13,Vendor D,Annotation,15,14,100.7,900,848,42,41
+2026-08-31,14,Vendor D,Annotation,15,15,120.4,900,937,46,46
+2026-09-01,14,Vendor D,Annotation,15,15,117.4,900,890,44,43
+2026-09-02,14,Vendor D,Annotation,15,15,113.6,900,896,44,42
+2026-09-03,14,Vendor D,Annotation,15,15,119.2,900,889,44,44
+2026-09-04,14,Vendor D,Annotation,15,15,110.4,900,881,44,44
+2026-09-07,15,Vendor D,Annotation,15,15,112.0,900,924,46,44
+2026-09-08,15,Vendor D,Annotation,15,14,110.3,900,870,43,43
+2026-09-09,15,Vendor D,Annotation,15,14,106.2,900,856,42,42
+2026-09-10,15,Vendor D,Annotation,15,14,104.0,900,813,40,38
+2026-09-11,15,Vendor D,Annotation,15,14,107.0,900,852,42,42
+2026-09-14,16,Vendor D,Annotation,15,14,105.2,900,852,42,39
+2026-09-15,16,Vendor D,Annotation,15,15,108.8,900,930,46,46
+2026-09-16,16,Vendor D,Annotation,15,14,109.5,900,828,41,40
+2026-09-17,16,Vendor D,Annotation,15,14,104.2,900,848,42,42
+2026-09-18,16,Vendor D,Annotation,15,14,103.4,900,849,42,42
+2026-09-21,17,Vendor D,Annotation,15,14,108.5,900,833,41,41
+2026-09-22,17,Vendor D,Annotation,15,15,106.4,900,921,46,46
+2026-09-23,17,Vendor D,Annotation,15,15,111.9,900,881,44,43
+2026-09-24,17,Vendor D,Annotation,15,14,102.0,900,818,40,39
+2026-09-25,17,Vendor D,Annotation,15,15,113.2,900,882,44,44
+2026-09-28,18,Vendor D,Annotation,15,14,109.5,900,821,41,41
+2026-09-29,18,Vendor D,Annotation,15,14,107.1,900,892,44,43
+2026-09-30,18,Vendor D,Annotation,15,14,106.5,900,841,42,42
+2026-10-01,18,Vendor D,Annotation,15,14,108.1,900,826,41,41
+2026-10-02,18,Vendor D,Annotation,15,14,106.7,900,802,40,40
+2026-10-05,19,Vendor D,Annotation,15,14,109.3,900,851,42,42
+2026-10-06,19,Vendor D,Annotation,15,15,110.4,900,941,47,47
+2026-10-07,19,Vendor D,Annotation,15,14,106.8,900,828,41,39
+2026-10-08,19,Vendor D,Annotation,15,14,109.5,900,837,41,40
+2026-10-09,19,Vendor D,Annotation,15,14,103.9,900,783,39,38
+2026-10-12,20,Vendor D,Annotation,15,14,103.2,900,842,42,42
+2026-10-13,20,Vendor D,Annotation,15,14,108.8,900,830,41,38
+2026-10-14,20,Vendor D,Annotation,15,14,107.3,900,830,41,37
+2026-10-15,20,Vendor D,Annotation,15,15,115.3,900,895,44,44
+2026-10-16,20,Vendor D,Annotation,15,14,104.7,900,811,40,39
+2026-10-19,21,Vendor D,Annotation,15,14,102.2,900,836,41,41
+2026-10-20,21,Vendor D,Annotation,15,15,114.9,900,912,45,45
+2026-10-21,21,Vendor D,Annotation,15,14,105.6,900,855,42,42
+2026-10-22,21,Vendor D,Annotation,15,14,110.0,900,812,40,38
+2026-10-23,21,Vendor D,Annotation,15,14,106.6,900,828,41,40
+2026-10-26,22,Vendor D,Annotation,15,14,105.1,900,822,41,40
+2026-10-27,22,Vendor D,Annotation,15,15,112.4,900,906,45,45
+2026-10-28,22,Vendor D,Annotation,15,15,113.6,900,920,46,44
+2026-10-29,22,Vendor D,Annotation,15,14,109.9,900,847,42,40
+2026-10-30,22,Vendor D,Annotation,15,15,116.3,900,861,43,43
+2026-11-02,23,Vendor D,Annotation,15,15,114.5,900,862,43,42
+2026-11-03,23,Vendor D,Annotation,15,14,101.8,900,853,42,42
+2026-11-04,23,Vendor D,Annotation,15,15,112.7,900,922,46,45
+2026-11-05,23,Vendor D,Annotation,15,14,100.4,900,839,41,41
+2026-11-06,23,Vendor D,Annotation,15,14,107.6,900,840,42,42
+2026-11-09,24,Vendor D,Annotation,15,14,105.7,900,806,40,39
+2026-11-10,24,Vendor D,Annotation,15,15,112.1,900,892,44,44
+2026-11-11,24,Vendor D,Annotation,15,14,106.3,900,867,43,42
+2026-11-12,24,Vendor D,Annotation,15,15,114.0,900,891,44,43
+2026-11-13,24,Vendor D,Annotation,15,14,104.3,900,884,44,44
+2026-11-16,25,Vendor D,Annotation,15,15,114.8,900,886,44,43
+2026-11-17,25,Vendor D,Annotation,15,14,106.3,900,850,42,40
+2026-11-18,25,Vendor D,Annotation,15,14,111.1,900,813,40,40
+2026-11-19,25,Vendor D,Annotation,15,15,111.3,900,880,44,43
+2026-11-20,25,Vendor D,Annotation,15,14,105.1,900,785,39,38
+2026-11-23,26,Vendor D,Annotation,15,14,109.4,900,807,40,38
+2026-11-24,26,Vendor D,Annotation,15,15,116.2,900,872,43,43
+2026-11-25,26,Vendor D,Annotation,15,14,105.9,900,872,43,42
+2026-11-26,26,Vendor D,Annotation,15,15,116.4,900,895,44,44
+2026-11-27,26,Vendor D,Annotation,15,14,107.3,900,836,41,40
+2026-06-01,1,Vendor D,Model evaluation,9,8,60.4,540,482,24,24
+2026-06-02,1,Vendor D,Model evaluation,9,9,68.9,540,569,28,28
+2026-06-03,1,Vendor D,Model evaluation,9,9,66.8,540,544,27,25
+2026-06-04,1,Vendor D,Model evaluation,9,9,68.9,540,509,25,24
+2026-06-05,1,Vendor D,Model evaluation,9,9,63.6,540,560,28,28
+2026-06-08,2,Vendor D,Model evaluation,9,9,67.2,540,528,26,26
+2026-06-09,2,Vendor D,Model evaluation,9,9,69.0,540,547,27,27
+2026-06-10,2,Vendor D,Model evaluation,9,9,67.1,540,545,27,26
+2026-06-11,2,Vendor D,Model evaluation,9,9,62.9,540,542,27,26
+2026-06-12,2,Vendor D,Model evaluation,9,9,69.2,540,538,26,24
+2026-06-15,3,Vendor D,Model evaluation,9,8,61.3,540,486,24,23
+2026-06-16,3,Vendor D,Model evaluation,9,9,64.0,540,532,26,26
+2026-06-17,3,Vendor D,Model evaluation,9,9,68.7,540,560,28,27
+2026-06-18,3,Vendor D,Model evaluation,9,9,71.1,540,512,25,25
+2026-06-19,3,Vendor D,Model evaluation,9,9,68.8,540,535,26,26
+2026-06-22,4,Vendor D,Model evaluation,9,9,69.0,540,559,27,27
+2026-06-23,4,Vendor D,Model evaluation,9,9,68.3,540,549,27,27
+2026-06-24,4,Vendor D,Model evaluation,9,8,62.9,540,463,23,23
+2026-06-25,4,Vendor D,Model evaluation,9,9,67.6,540,529,26,26
+2026-06-26,4,Vendor D,Model evaluation,9,8,59.2,540,519,25,25
+2026-06-29,5,Vendor D,Model evaluation,9,9,68.5,540,553,27,27
+2026-06-30,5,Vendor D,Model evaluation,9,9,69.8,540,528,26,25
+2026-07-01,5,Vendor D,Model evaluation,9,8,59.4,540,463,23,23
+2026-07-02,5,Vendor D,Model evaluation,9,8,59.1,540,473,23,20
+2026-07-03,5,Vendor D,Model evaluation,9,9,70.0,540,539,26,24
+2026-07-06,6,Vendor D,Model evaluation,9,9,67.0,540,542,27,26
+2026-07-07,6,Vendor D,Model evaluation,9,9,69.2,540,532,26,26
+2026-07-08,6,Vendor D,Model evaluation,9,9,68.5,540,529,26,26
+2026-07-09,6,Vendor D,Model evaluation,9,9,69.4,540,528,26,25
+2026-07-10,6,Vendor D,Model evaluation,9,9,69.8,540,570,28,27
+2026-07-13,7,Vendor D,Model evaluation,9,9,67.6,540,549,27,27
+2026-07-14,7,Vendor D,Model evaluation,9,9,69.1,540,552,27,27
+2026-07-15,7,Vendor D,Model evaluation,9,9,68.6,540,529,26,26
+2026-07-16,7,Vendor D,Model evaluation,9,9,66.1,540,515,25,24
+2026-07-17,7,Vendor D,Model evaluation,9,9,68.9,540,544,27,27
+2026-07-20,8,Vendor D,Model evaluation,9,9,69.7,540,538,26,26
+2026-07-21,8,Vendor D,Model evaluation,9,9,67.5,540,510,25,24
+2026-07-22,8,Vendor D,Model evaluation,9,9,69.2,540,534,26,26
+2026-07-23,8,Vendor D,Model evaluation,9,9,67.4,540,557,27,26
+2026-07-24,8,Vendor D,Model evaluation,9,9,70.0,540,534,26,26
+2026-07-27,9,Vendor D,Model evaluation,9,8,59.3,540,479,23,23
+2026-07-28,9,Vendor D,Model evaluation,9,9,67.8,540,522,26,25
+2026-07-29,9,Vendor D,Model evaluation,9,9,67.9,540,576,28,26
+2026-07-30,9,Vendor D,Model evaluation,9,9,67.0,540,554,27,27
+2026-07-31,9,Vendor D,Model evaluation,9,9,68.2,540,538,26,26
+2026-08-03,10,Vendor D,Model evaluation,9,9,69.8,540,520,26,26
+2026-08-04,10,Vendor D,Model evaluation,9,9,68.9,540,548,27,26
+2026-08-05,10,Vendor D,Model evaluation,9,9,68.7,540,553,27,26
+2026-08-06,10,Vendor D,Model evaluation,9,9,73.5,540,544,27,27
+2026-08-07,10,Vendor D,Model evaluation,9,9,66.6,540,557,27,26
+2026-08-10,11,Vendor D,Model evaluation,9,9,63.6,540,534,26,26
+2026-08-11,11,Vendor D,Model evaluation,9,9,66.9,540,518,25,24
+2026-08-12,11,Vendor D,Model evaluation,9,9,70.6,540,526,26,25
+2026-08-13,11,Vendor D,Model evaluation,9,8,58.7,540,480,24,24
+2026-08-14,11,Vendor D,Model evaluation,9,8,55.8,540,490,24,22
+2026-08-17,12,Vendor D,Model evaluation,9,9,69.0,540,553,27,27
+2026-08-18,12,Vendor D,Model evaluation,9,9,69.4,540,539,26,26
+2026-08-19,12,Vendor D,Model evaluation,9,8,64.0,540,471,23,22
+2026-08-20,12,Vendor D,Model evaluation,9,9,67.7,540,539,26,26
+2026-08-21,12,Vendor D,Model evaluation,9,8,63.8,540,477,23,22
+2026-08-24,13,Vendor D,Model evaluation,9,9,67.2,540,563,28,27
+2026-08-25,13,Vendor D,Model evaluation,9,9,67.6,540,536,26,26
+2026-08-26,13,Vendor D,Model evaluation,9,8,57.7,540,464,23,23
+2026-08-27,13,Vendor D,Model evaluation,9,9,64.8,540,523,26,26
+2026-08-28,13,Vendor D,Model evaluation,9,9,66.6,540,515,25,25
+2026-08-31,14,Vendor D,Model evaluation,9,9,70.0,540,550,27,26
+2026-09-01,14,Vendor D,Model evaluation,9,9,68.0,540,573,28,28
+2026-09-02,14,Vendor D,Model evaluation,9,9,65.8,540,529,26,24
+2026-09-03,14,Vendor D,Model evaluation,9,8,61.8,540,489,24,24
+2026-09-04,14,Vendor D,Model evaluation,9,9,66.8,540,534,26,26
+2026-09-07,15,Vendor D,Model evaluation,9,8,61.1,540,460,23,23
+2026-09-08,15,Vendor D,Model evaluation,9,9,70.1,540,549,27,27
+2026-09-09,15,Vendor D,Model evaluation,9,9,68.9,540,529,26,26
+2026-09-10,15,Vendor D,Model evaluation,9,9,68.8,540,565,28,28
+2026-09-11,15,Vendor D,Model evaluation,9,9,65.8,540,522,26,26
+2026-09-14,16,Vendor D,Model evaluation,9,9,69.5,540,560,28,26
+2026-09-15,16,Vendor D,Model evaluation,9,8,60.9,540,480,24,24
+2026-09-16,16,Vendor D,Model evaluation,9,9,69.8,540,524,26,26
+2026-09-17,16,Vendor D,Model evaluation,9,9,69.3,540,545,27,27
+2026-09-18,16,Vendor D,Model evaluation,9,9,65.3,540,539,26,26
+2026-09-21,17,Vendor D,Model evaluation,9,9,69.9,540,543,27,23
+2026-09-22,17,Vendor D,Model evaluation,9,9,70.6,540,545,27,27
+2026-09-23,17,Vendor D,Model evaluation,9,9,66.8,540,568,28,28
+2026-09-24,17,Vendor D,Model evaluation,9,9,68.9,540,512,25,25
+2026-09-25,17,Vendor D,Model evaluation,9,9,67.5,540,535,26,26
+2026-09-28,18,Vendor D,Model evaluation,9,9,70.9,540,545,27,27
+2026-09-29,18,Vendor D,Model evaluation,9,9,66.9,540,538,26,26
+2026-09-30,18,Vendor D,Model evaluation,9,9,68.5,540,505,25,25
+2026-10-01,18,Vendor D,Model evaluation,9,9,69.5,540,544,27,27
+2026-10-02,18,Vendor D,Model evaluation,9,9,67.7,540,522,26,26
+2026-10-05,19,Vendor D,Model evaluation,9,9,65.9,540,556,27,26
+2026-10-06,19,Vendor D,Model evaluation,9,9,68.7,540,549,27,27
+2026-10-07,19,Vendor D,Model evaluation,9,9,68.8,540,512,25,25
+2026-10-08,19,Vendor D,Model evaluation,9,9,69.1,540,544,27,27
+2026-10-09,19,Vendor D,Model evaluation,9,8,60.7,540,471,23,21
+2026-10-12,20,Vendor D,Model evaluation,9,9,67.8,540,552,27,26
+2026-10-13,20,Vendor D,Model evaluation,9,9,67.9,540,528,26,26
+2026-10-14,20,Vendor D,Model evaluation,9,8,58.2,540,486,24,24
+2026-10-15,20,Vendor D,Model evaluation,9,9,66.1,540,517,25,25
+2026-10-16,20,Vendor D,Model evaluation,9,9,66.7,540,531,26,25
+2026-10-19,21,Vendor D,Model evaluation,9,9,70.4,540,533,26,24
+2026-10-20,21,Vendor D,Model evaluation,9,8,60.6,540,477,23,23
+2026-10-21,21,Vendor D,Model evaluation,9,9,69.9,540,560,28,28
+2026-10-22,21,Vendor D,Model evaluation,9,8,61.9,540,468,23,21
+2026-10-23,21,Vendor D,Model evaluation,9,9,66.9,540,546,27,27
+2026-10-26,22,Vendor D,Model evaluation,9,9,70.0,540,523,26,25
+2026-10-27,22,Vendor D,Model evaluation,9,9,68.7,540,557,27,27
+2026-10-28,22,Vendor D,Model evaluation,9,9,67.9,540,533,26,26
+2026-10-29,22,Vendor D,Model evaluation,9,8,62.1,540,465,23,23
+2026-10-30,22,Vendor D,Model evaluation,9,9,64.6,540,554,27,27
+2026-11-02,23,Vendor D,Model evaluation,9,9,68.3,540,571,28,28
+2026-11-03,23,Vendor D,Model evaluation,9,9,69.1,540,541,27,27
+2026-11-04,23,Vendor D,Model evaluation,9,9,67.3,540,541,27,25
+2026-11-05,23,Vendor D,Model evaluation,9,9,66.6,540,528,26,23
+2026-11-06,23,Vendor D,Model evaluation,9,9,69.3,540,518,25,25
+2026-11-09,24,Vendor D,Model evaluation,9,9,70.3,540,577,28,28
+2026-11-10,24,Vendor D,Model evaluation,9,9,71.3,540,556,27,27
+2026-11-11,24,Vendor D,Model evaluation,9,9,70.0,540,533,26,26
+2026-11-12,24,Vendor D,Model evaluation,9,9,68.0,540,540,27,27
+2026-11-13,24,Vendor D,Model evaluation,9,9,69.8,540,536,26,26
+2026-11-16,25,Vendor D,Model evaluation,9,9,65.8,540,534,26,26
+2026-11-17,25,Vendor D,Model evaluation,9,9,69.3,540,562,28,28
+2026-11-18,25,Vendor D,Model evaluation,9,9,68.4,540,540,27,27
+2026-11-19,25,Vendor D,Model evaluation,9,9,69.1,540,547,27,27
+2026-11-20,25,Vendor D,Model evaluation,9,9,63.2,540,532,26,25
+2026-11-23,26,Vendor D,Model evaluation,9,9,71.3,540,527,26,25
+2026-11-24,26,Vendor D,Model evaluation,9,9,68.3,540,540,27,27
+2026-11-25,26,Vendor D,Model evaluation,9,9,67.2,540,548,27,24
+2026-11-26,26,Vendor D,Model evaluation,9,9,65.7,540,566,28,28
+2026-11-27,26,Vendor D,Model evaluation,9,9,65.0,540,522,26,25
+2026-06-01,1,Vendor E,Annotation,22,21,159.2,1320,1243,62,61
+2026-06-02,1,Vendor E,Annotation,22,21,168.5,1320,1312,65,61
+2026-06-03,1,Vendor E,Annotation,22,21,159.3,1320,1257,62,62
+2026-06-04,1,Vendor E,Annotation,22,21,162.2,1320,1259,62,61
+2026-06-05,1,Vendor E,Annotation,22,21,161.7,1320,1272,63,62
+2026-06-08,2,Vendor E,Annotation,22,21,159.9,1320,1215,60,59
+2026-06-09,2,Vendor E,Annotation,22,21,157.6,1320,1224,61,59
+2026-06-10,2,Vendor E,Annotation,22,21,153.4,1320,1222,61,60
+2026-06-11,2,Vendor E,Annotation,22,21,162.7,1320,1239,61,60
+2026-06-12,2,Vendor E,Annotation,22,21,156.3,1320,1305,65,64
+2026-06-15,3,Vendor E,Annotation,22,21,151.3,1320,1311,65,64
+2026-06-16,3,Vendor E,Annotation,22,21,159.8,1320,1249,62,58
+2026-06-17,3,Vendor E,Annotation,22,21,152.9,1320,1239,61,59
+2026-06-18,3,Vendor E,Annotation,22,21,155.9,1320,1272,63,59
+2026-06-19,3,Vendor E,Annotation,22,21,156.7,1320,1289,64,63
+2026-06-22,4,Vendor E,Annotation,22,21,173.2,1320,1299,64,62
+2026-06-23,4,Vendor E,Annotation,22,21,165.6,1320,1324,66,65
+2026-06-24,4,Vendor E,Annotation,22,21,161.6,1320,1213,60,56
+2026-06-25,4,Vendor E,Annotation,22,21,163.4,1320,1278,63,61
+2026-06-26,4,Vendor E,Annotation,22,21,153.3,1320,1184,59,58
+2026-06-29,5,Vendor E,Annotation,22,21,164.3,1320,1236,61,59
+2026-06-30,5,Vendor E,Annotation,22,21,160.1,1320,1242,62,59
+2026-07-01,5,Vendor E,Annotation,22,21,161.2,1320,1222,61,60
+2026-07-02,5,Vendor E,Annotation,22,21,155.6,1320,1231,61,60
+2026-07-03,5,Vendor E,Annotation,22,21,155.8,1320,1272,63,62
+2026-07-06,6,Vendor E,Annotation,22,22,163.9,1320,1318,65,63
+2026-07-07,6,Vendor E,Annotation,22,21,156.2,1320,1297,64,63
+2026-07-08,6,Vendor E,Annotation,22,22,167.8,1320,1307,65,65
+2026-07-09,6,Vendor E,Annotation,22,21,155.3,1320,1278,63,62
+2026-07-10,6,Vendor E,Annotation,22,21,162.8,1320,1310,65,63
+2026-07-13,7,Vendor E,Annotation,22,21,153.2,1320,1235,61,61
+2026-07-14,7,Vendor E,Annotation,22,22,176.1,1320,1287,64,62
+2026-07-15,7,Vendor E,Annotation,22,21,161.3,1320,1271,63,61
+2026-07-16,7,Vendor E,Annotation,22,21,162.9,1320,1293,64,61
+2026-07-17,7,Vendor E,Annotation,22,21,160.4,1320,1264,63,60
+2026-07-20,8,Vendor E,Annotation,22,21,154.6,1320,1314,65,65
+2026-07-21,8,Vendor E,Annotation,22,21,160.8,1320,1297,64,64
+2026-07-22,8,Vendor E,Annotation,22,21,151.5,1320,1257,62,58
+2026-07-23,8,Vendor E,Annotation,22,21,160.2,1320,1332,66,63
+2026-07-24,8,Vendor E,Annotation,22,22,164.8,1320,1391,69,64
+2026-07-27,9,Vendor E,Annotation,22,21,160.9,1320,1257,62,60
+2026-07-28,9,Vendor E,Annotation,22,21,159.5,1320,1248,62,59
+2026-07-29,9,Vendor E,Annotation,22,22,164.3,1320,1293,64,63
+2026-07-30,9,Vendor E,Annotation,22,21,154.3,1320,1250,62,61
+2026-07-31,9,Vendor E,Annotation,22,22,160.9,1320,1255,62,61
+2026-08-03,10,Vendor E,Annotation,22,21,161.4,1320,1304,65,61
+2026-08-04,10,Vendor E,Annotation,22,21,162.7,1320,1209,60,59
+2026-08-05,10,Vendor E,Annotation,22,22,160.2,1320,1321,66,63
+2026-08-06,10,Vendor E,Annotation,22,21,165.0,1320,1239,61,57
+2026-08-07,10,Vendor E,Annotation,22,21,162.2,1320,1296,64,64
+2026-08-10,11,Vendor E,Annotation,22,21,154.6,1320,1253,62,61
+2026-08-11,11,Vendor E,Annotation,22,21,156.7,1320,1263,63,62
+2026-08-12,11,Vendor E,Annotation,22,21,160.9,1320,1218,60,58
+2026-08-13,11,Vendor E,Annotation,22,21,157.1,1320,1257,62,62
+2026-08-14,11,Vendor E,Annotation,22,21,154.0,1320,1287,64,59
+2026-08-17,12,Vendor E,Annotation,22,21,152.9,1320,1258,62,61
+2026-08-18,12,Vendor E,Annotation,22,21,155.9,1320,1326,66,63
+2026-08-19,12,Vendor E,Annotation,22,21,151.8,1320,1308,65,62
+2026-08-20,12,Vendor E,Annotation,22,21,158.9,1320,1219,60,56
+2026-08-21,12,Vendor E,Annotation,22,21,163.0,1320,1315,65,65
+2026-08-24,13,Vendor E,Annotation,22,21,157.6,1320,1277,63,63
+2026-08-25,13,Vendor E,Annotation,22,21,155.9,1320,1284,64,62
+2026-08-26,13,Vendor E,Annotation,22,21,157.4,1320,1260,63,62
+2026-08-27,13,Vendor E,Annotation,22,21,167.6,1320,1233,61,60
+2026-08-28,13,Vendor E,Annotation,22,21,149.7,1320,1252,62,59
+2026-08-31,14,Vendor E,Annotation,22,21,157.1,1320,1282,64,63
+2026-09-01,14,Vendor E,Annotation,22,21,150.3,1320,1218,60,59
+2026-09-02,14,Vendor E,Annotation,22,21,157.4,1320,1213,60,57
+2026-09-03,14,Vendor E,Annotation,22,21,159.7,1320,1201,60,58
+2026-09-04,14,Vendor E,Annotation,22,21,159.9,1320,1313,65,64
+2026-09-07,15,Vendor E,Annotation,22,21,162.3,1320,1229,61,61
+2026-09-08,15,Vendor E,Annotation,22,21,161.5,1320,1268,63,62
+2026-09-09,15,Vendor E,Annotation,22,21,162.2,1320,1258,62,60
+2026-09-10,15,Vendor E,Annotation,22,21,155.8,1320,1176,58,56
+2026-09-11,15,Vendor E,Annotation,22,21,161.2,1320,1282,64,61
+2026-09-14,16,Vendor E,Annotation,22,22,174.7,1320,1359,67,65
+2026-09-15,16,Vendor E,Annotation,22,21,158.9,1320,1281,64,61
+2026-09-16,16,Vendor E,Annotation,22,21,160.6,1320,1278,63,59
+2026-09-17,16,Vendor E,Annotation,22,22,178.2,1320,1337,66,66
+2026-09-18,16,Vendor E,Annotation,22,21,165.2,1320,1214,60,58
+2026-09-21,17,Vendor E,Annotation,22,21,158.2,1320,1200,60,58
+2026-09-22,17,Vendor E,Annotation,22,21,161.3,1320,1242,62,61
+2026-09-23,17,Vendor E,Annotation,22,21,161.7,1320,1316,65,64
+2026-09-24,17,Vendor E,Annotation,22,21,157.2,1320,1289,64,61
+2026-09-25,17,Vendor E,Annotation,22,21,160.3,1320,1295,64,63
+2026-09-28,18,Vendor E,Annotation,22,21,158.8,1320,1232,61,60
+2026-09-29,18,Vendor E,Annotation,22,22,173.1,1320,1345,67,66
+2026-09-30,18,Vendor E,Annotation,22,21,158.7,1320,1263,63,61
+2026-10-01,18,Vendor E,Annotation,22,21,156.7,1320,1086,54,50
+2026-10-02,18,Vendor E,Annotation,22,21,159.1,1320,1105,55,55
+2026-10-05,19,Vendor E,Annotation,22,22,168.0,1320,1184,59,59
+2026-10-06,19,Vendor E,Annotation,22,22,169.0,1320,1008,50,49
+2026-10-07,19,Vendor E,Annotation,22,20,158.1,1320,968,48,45
+2026-10-08,19,Vendor E,Annotation,22,20,153.8,1320,1092,54,52
+2026-10-09,19,Vendor E,Annotation,22,21,151.8,1320,1131,56,51
+2026-10-12,20,Vendor E,Annotation,22,20,145.9,1320,1029,51,47
+2026-10-13,20,Vendor E,Annotation,22,21,153.6,1320,1134,56,54
+2026-10-14,20,Vendor E,Annotation,22,21,151.4,1320,1097,54,52
+2026-10-15,20,Vendor E,Annotation,22,21,160.6,1320,1100,55,53
+2026-10-16,20,Vendor E,Annotation,22,21,160.9,1320,1102,55,52
+2026-10-19,21,Vendor E,Annotation,22,21,161.2,1320,1109,55,55
+2026-10-20,21,Vendor E,Annotation,22,21,152.7,1320,1121,56,55
+2026-10-21,21,Vendor E,Annotation,22,21,167.6,1320,1096,54,51
+2026-10-22,21,Vendor E,Annotation,22,21,166.0,1320,1154,57,55
+2026-10-23,21,Vendor E,Annotation,22,22,165.7,1320,1152,57,56
+2026-10-26,22,Vendor E,Annotation,22,22,168.3,1320,1147,57,53
+2026-10-27,22,Vendor E,Annotation,22,21,164.4,1320,1128,56,55
+2026-10-28,22,Vendor E,Annotation,22,21,163.9,1320,1123,56,52
+2026-10-29,22,Vendor E,Annotation,22,21,146.4,1320,1121,56,54
+2026-10-30,22,Vendor E,Annotation,22,21,159.6,1320,1093,54,53
+2026-11-02,23,Vendor E,Annotation,22,21,162.9,1320,1260,63,63
+2026-11-03,23,Vendor E,Annotation,22,21,152.4,1320,1239,61,58
+2026-11-04,23,Vendor E,Annotation,22,20,152.1,1320,1249,62,61
+2026-11-05,23,Vendor E,Annotation,22,21,161.5,1320,1284,64,61
+2026-11-06,23,Vendor E,Annotation,22,21,164.4,1320,1282,64,63
+2026-11-09,24,Vendor E,Annotation,22,21,152.0,1320,1203,60,59
+2026-11-10,24,Vendor E,Annotation,22,21,161.0,1320,1302,65,63
+2026-11-11,24,Vendor E,Annotation,22,21,156.0,1320,1252,62,62
+2026-11-12,24,Vendor E,Annotation,22,22,169.7,1320,1296,64,64
+2026-11-13,24,Vendor E,Annotation,22,21,157.6,1320,1322,66,63
+2026-11-16,25,Vendor E,Annotation,22,22,169.8,1320,1317,65,65
+2026-11-17,25,Vendor E,Annotation,22,21,160.1,1320,1266,63,61
+2026-11-18,25,Vendor E,Annotation,22,21,153.1,1320,1215,60,60
+2026-11-19,25,Vendor E,Annotation,22,22,169.6,1320,1283,64,60
+2026-11-20,25,Vendor E,Annotation,22,21,159.7,1320,1243,62,61
+2026-11-23,26,Vendor E,Annotation,22,21,169.1,1320,1267,63,61
+2026-11-24,26,Vendor E,Annotation,22,21,153.7,1320,1286,64,64
+2026-11-25,26,Vendor E,Annotation,22,21,155.6,1320,1254,62,59
+2026-11-26,26,Vendor E,Annotation,22,22,169.3,1320,1342,67,66
+2026-11-27,26,Vendor E,Annotation,22,21,160.7,1320,1249,62,62
+2026-06-01,1,Vendor E,Model evaluation,13,12,88.0,780,723,36,35
+2026-06-02,1,Vendor E,Model evaluation,13,13,101.3,780,839,41,40
+2026-06-03,1,Vendor E,Model evaluation,13,12,91.7,780,724,36,35
+2026-06-04,1,Vendor E,Model evaluation,13,12,93.4,780,703,35,34
+2026-06-05,1,Vendor E,Model evaluation,13,12,90.5,780,719,35,33
+2026-06-08,2,Vendor E,Model evaluation,13,13,101.3,780,813,40,39
+2026-06-09,2,Vendor E,Model evaluation,13,13,101.6,780,795,39,35
+2026-06-10,2,Vendor E,Model evaluation,13,12,93.1,780,719,35,33
+2026-06-11,2,Vendor E,Model evaluation,13,13,101.9,780,755,37,37
+2026-06-12,2,Vendor E,Model evaluation,13,12,90.5,780,748,37,35
+2026-06-15,3,Vendor E,Model evaluation,13,13,105.2,780,784,39,39
+2026-06-16,3,Vendor E,Model evaluation,13,13,97.5,780,764,38,35
+2026-06-17,3,Vendor E,Model evaluation,13,13,97.9,780,778,38,36
+2026-06-18,3,Vendor E,Model evaluation,13,13,99.8,780,826,41,41
+2026-06-19,3,Vendor E,Model evaluation,13,13,103.2,780,826,41,39
+2026-06-22,4,Vendor E,Model evaluation,13,12,92.6,780,756,37,36
+2026-06-23,4,Vendor E,Model evaluation,13,12,90.4,780,716,35,35
+2026-06-24,4,Vendor E,Model evaluation,13,12,91.3,780,701,35,33
+2026-06-25,4,Vendor E,Model evaluation,13,13,99.3,780,793,39,38
+2026-06-26,4,Vendor E,Model evaluation,13,13,99.0,780,783,39,39
+2026-06-29,5,Vendor E,Model evaluation,13,12,95.3,780,778,38,37
+2026-06-30,5,Vendor E,Model evaluation,13,12,91.0,780,739,36,36
+2026-07-01,5,Vendor E,Model evaluation,13,13,97.0,780,774,38,37
+2026-07-02,5,Vendor E,Model evaluation,13,12,88.5,780,736,36,35
+2026-07-03,5,Vendor E,Model evaluation,13,12,87.6,780,734,36,35
+2026-07-06,6,Vendor E,Model evaluation,13,12,93.2,780,700,35,34
+2026-07-07,6,Vendor E,Model evaluation,13,12,92.9,780,680,34,33
+2026-07-08,6,Vendor E,Model evaluation,13,13,96.4,780,798,39,36
+2026-07-09,6,Vendor E,Model evaluation,13,12,87.8,780,754,37,36
+2026-07-10,6,Vendor E,Model evaluation,13,13,96.7,780,778,38,35
+2026-07-13,7,Vendor E,Model evaluation,13,13,99.3,780,775,38,36
+2026-07-14,7,Vendor E,Model evaluation,13,12,90.3,780,707,35,34
+2026-07-15,7,Vendor E,Model evaluation,13,12,94.8,780,715,35,35
+2026-07-16,7,Vendor E,Model evaluation,13,13,98.4,780,768,38,37
+2026-07-17,7,Vendor E,Model evaluation,13,12,93.4,780,725,36,35
+2026-07-20,8,Vendor E,Model evaluation,13,12,91.7,780,754,37,36
+2026-07-21,8,Vendor E,Model evaluation,13,13,98.7,780,800,40,38
+2026-07-22,8,Vendor E,Model evaluation,13,13,96.2,780,746,37,36
+2026-07-23,8,Vendor E,Model evaluation,13,12,92.9,780,736,36,33
+2026-07-24,8,Vendor E,Model evaluation,13,12,93.7,780,687,34,32
+2026-07-27,9,Vendor E,Model evaluation,13,12,87.1,780,716,35,32
+2026-07-28,9,Vendor E,Model evaluation,13,13,99.0,780,764,38,34
+2026-07-29,9,Vendor E,Model evaluation,13,13,103.0,780,813,40,40
+2026-07-30,9,Vendor E,Model evaluation,13,12,90.5,780,731,36,34
+2026-07-31,9,Vendor E,Model evaluation,13,13,98.6,780,748,37,34
+2026-08-03,10,Vendor E,Model evaluation,13,12,93.3,780,708,35,34
+2026-08-04,10,Vendor E,Model evaluation,13,12,90.2,780,694,34,33
+2026-08-05,10,Vendor E,Model evaluation,13,13,97.4,780,755,37,36
+2026-08-06,10,Vendor E,Model evaluation,13,12,89.1,780,723,36,36
+2026-08-07,10,Vendor E,Model evaluation,13,13,100.5,780,796,39,38
+2026-08-10,11,Vendor E,Model evaluation,13,12,88.0,780,737,36,35
+2026-08-11,11,Vendor E,Model evaluation,13,12,96.1,780,700,35,35
+2026-08-12,11,Vendor E,Model evaluation,13,12,85.9,780,727,36,35
+2026-08-13,11,Vendor E,Model evaluation,13,12,93.1,780,735,36,35
+2026-08-14,11,Vendor E,Model evaluation,13,13,95.4,780,772,38,38
+2026-08-17,12,Vendor E,Model evaluation,13,13,101.4,780,760,38,37
+2026-08-18,12,Vendor E,Model evaluation,13,12,89.5,780,707,35,33
+2026-08-19,12,Vendor E,Model evaluation,13,13,98.1,780,837,41,41
+2026-08-20,12,Vendor E,Model evaluation,13,12,90.7,780,723,36,35
+2026-08-21,12,Vendor E,Model evaluation,13,13,95.4,780,753,37,37
+2026-08-24,13,Vendor E,Model evaluation,13,13,101.4,780,802,40,40
+2026-08-25,13,Vendor E,Model evaluation,13,12,93.1,780,730,36,35
+2026-08-26,13,Vendor E,Model evaluation,13,12,91.6,780,739,36,35
+2026-08-27,13,Vendor E,Model evaluation,13,12,88.7,780,674,33,31
+2026-08-28,13,Vendor E,Model evaluation,13,13,99.7,780,825,41,39
+2026-08-31,14,Vendor E,Model evaluation,13,12,90.0,780,705,35,34
+2026-09-01,14,Vendor E,Model evaluation,13,12,89.3,780,694,34,32
+2026-09-02,14,Vendor E,Model evaluation,13,13,94.5,780,771,38,34
+2026-09-03,14,Vendor E,Model evaluation,13,13,97.1,780,781,39,37
+2026-09-04,14,Vendor E,Model evaluation,13,13,100.5,780,717,35,33
+2026-09-07,15,Vendor E,Model evaluation,13,13,94.0,780,772,38,36
+2026-09-08,15,Vendor E,Model evaluation,13,13,96.8,780,780,39,36
+2026-09-09,15,Vendor E,Model evaluation,13,12,93.2,780,678,33,31
+2026-09-10,15,Vendor E,Model evaluation,13,12,91.8,780,721,36,36
+2026-09-11,15,Vendor E,Model evaluation,13,12,93.3,780,691,34,31
+2026-09-14,16,Vendor E,Model evaluation,13,12,93.2,780,731,36,35
+2026-09-15,16,Vendor E,Model evaluation,13,13,96.6,780,783,39,39
+2026-09-16,16,Vendor E,Model evaluation,13,12,94.6,780,703,35,34
+2026-09-17,16,Vendor E,Model evaluation,13,12,94.1,780,741,37,37
+2026-09-18,16,Vendor E,Model evaluation,13,12,91.2,780,705,35,34
+2026-09-21,17,Vendor E,Model evaluation,13,13,98.0,780,780,39,37
+2026-09-22,17,Vendor E,Model evaluation,13,12,91.1,780,739,36,36
+2026-09-23,17,Vendor E,Model evaluation,13,12,93.3,780,717,35,34
+2026-09-24,17,Vendor E,Model evaluation,13,12,90.8,780,691,34,34
+2026-09-25,17,Vendor E,Model evaluation,13,13,98.7,780,768,38,37
+2026-09-28,18,Vendor E,Model evaluation,13,13,96.6,780,768,38,38
+2026-09-29,18,Vendor E,Model evaluation,13,12,92.9,780,741,37,37
+2026-09-30,18,Vendor E,Model evaluation,13,13,95.8,780,780,39,38
+2026-10-01,18,Vendor E,Model evaluation,13,12,92.3,780,627,31,31
+2026-10-02,18,Vendor E,Model evaluation,13,12,92.2,780,655,32,31
+2026-10-05,19,Vendor E,Model evaluation,13,13,93.5,780,697,34,34
+2026-10-06,19,Vendor E,Model evaluation,13,12,93.0,780,664,33,32
+2026-10-07,19,Vendor E,Model evaluation,13,13,105.5,780,699,34,34
+2026-10-08,19,Vendor E,Model evaluation,13,12,94.2,780,615,30,30
+2026-10-09,19,Vendor E,Model evaluation,13,12,94.8,780,635,31,29
+2026-10-12,20,Vendor E,Model evaluation,13,12,88.2,780,635,31,31
+2026-10-13,20,Vendor E,Model evaluation,13,13,96.9,780,681,34,32
+2026-10-14,20,Vendor E,Model evaluation,13,13,94.2,780,679,33,29
+2026-10-15,20,Vendor E,Model evaluation,13,13,102.0,780,688,34,34
+2026-10-16,20,Vendor E,Model evaluation,13,13,98.6,780,675,33,31
+2026-10-19,21,Vendor E,Model evaluation,13,12,90.6,780,635,31,31
+2026-10-20,21,Vendor E,Model evaluation,13,13,98.5,780,677,33,33
+2026-10-21,21,Vendor E,Model evaluation,13,13,99.2,780,681,34,33
+2026-10-22,21,Vendor E,Model evaluation,13,12,92.1,780,607,30,28
+2026-10-23,21,Vendor E,Model evaluation,13,12,89.2,780,645,32,31
+2026-10-26,22,Vendor E,Model evaluation,13,13,99.7,780,681,34,32
+2026-10-27,22,Vendor E,Model evaluation,13,13,96.7,780,729,36,36
+2026-10-28,22,Vendor E,Model evaluation,13,12,93.1,780,647,32,32
+2026-10-29,22,Vendor E,Model evaluation,13,13,103.6,780,681,34,34
+2026-10-30,22,Vendor E,Model evaluation,13,12,95.3,780,614,30,29
+2026-11-02,23,Vendor E,Model evaluation,13,13,104.3,780,769,38,36
+2026-11-03,23,Vendor E,Model evaluation,13,13,94.2,780,796,39,39
+2026-11-04,23,Vendor E,Model evaluation,13,12,89.1,780,735,36,35
+2026-11-05,23,Vendor E,Model evaluation,13,13,102.7,780,744,37,37
+2026-11-06,23,Vendor E,Model evaluation,13,12,87.8,780,728,36,36
+2026-11-09,24,Vendor E,Model evaluation,13,12,94.0,780,692,34,33
+2026-11-10,24,Vendor E,Model evaluation,13,13,96.3,780,780,39,36
+2026-11-11,24,Vendor E,Model evaluation,13,13,97.7,780,774,38,37
+2026-11-12,24,Vendor E,Model evaluation,13,13,99.0,780,756,37,35
+2026-11-13,24,Vendor E,Model evaluation,13,12,94.5,780,716,35,35
+2026-11-16,25,Vendor E,Model evaluation,13,12,92.7,780,662,33,33
+2026-11-17,25,Vendor E,Model evaluation,13,13,101.3,780,753,37,37
+2026-11-18,25,Vendor E,Model evaluation,13,12,91.7,780,715,35,35
+2026-11-19,25,Vendor E,Model evaluation,13,13,101.1,780,805,40,40
+2026-11-20,25,Vendor E,Model evaluation,13,13,99.2,780,808,40,39
+2026-11-23,26,Vendor E,Model evaluation,13,13,103.0,780,779,38,36
+2026-11-24,26,Vendor E,Model evaluation,13,13,99.6,780,772,38,38
+2026-11-25,26,Vendor E,Model evaluation,13,12,91.5,780,725,36,35
+2026-11-26,26,Vendor E,Model evaluation,13,13,101.3,780,773,38,36
+2026-11-27,26,Vendor E,Model evaluation,13,12,92.8,780,723,36,35
+2026-06-01,1,Vendor F,Annotation,18,17,130.0,1080,1025,51,50
+2026-06-02,1,Vendor F,Annotation,18,17,129.0,1080,955,47,47
+2026-06-03,1,Vendor F,Annotation,18,17,127.0,1080,1009,50,49
+2026-06-04,1,Vendor F,Annotation,18,17,129.0,1080,1019,50,46
+2026-06-05,1,Vendor F,Annotation,18,18,135.3,1080,1044,52,52
+2026-06-08,2,Vendor F,Annotation,18,17,129.1,1080,1046,52,51
+2026-06-09,2,Vendor F,Annotation,18,18,142.0,1080,1170,58,57
+2026-06-10,2,Vendor F,Annotation,18,18,134.8,1080,1083,54,51
+2026-06-11,2,Vendor F,Annotation,18,17,126.9,1080,1032,51,50
+2026-06-12,2,Vendor F,Annotation,18,17,125.3,1080,992,49,47
+2026-06-15,3,Vendor F,Annotation,18,18,139.5,1080,1114,55,52
+2026-06-16,3,Vendor F,Annotation,18,18,140.1,1080,1092,54,54
+2026-06-17,3,Vendor F,Annotation,18,17,128.2,1080,1055,52,49
+2026-06-18,3,Vendor F,Annotation,18,18,132.6,1080,1043,52,51
+2026-06-19,3,Vendor F,Annotation,18,17,131.4,1080,1040,52,52
+2026-06-22,4,Vendor F,Annotation,18,17,129.1,1080,1071,53,49
+2026-06-23,4,Vendor F,Annotation,18,17,125.5,1080,1012,50,49
+2026-06-24,4,Vendor F,Annotation,18,17,131.3,1080,1012,50,49
+2026-06-25,4,Vendor F,Annotation,18,17,123.3,1080,1034,51,48
+2026-06-26,4,Vendor F,Annotation,18,17,133.2,1080,989,49,47
+2026-06-29,5,Vendor F,Annotation,18,17,133.5,1080,1065,53,53
+2026-06-30,5,Vendor F,Annotation,18,17,131.2,1080,966,48,46
+2026-07-01,5,Vendor F,Annotation,18,17,127.7,1080,1024,51,49
+2026-07-02,5,Vendor F,Annotation,18,17,132.1,1080,1028,51,48
+2026-07-03,5,Vendor F,Annotation,18,17,135.0,1080,1044,52,50
+2026-07-06,6,Vendor F,Annotation,18,17,128.4,1080,1015,50,49
+2026-07-07,6,Vendor F,Annotation,18,18,135.7,1080,1100,55,54
+2026-07-08,6,Vendor F,Annotation,18,17,128.7,1080,1018,50,49
+2026-07-09,6,Vendor F,Annotation,18,17,125.5,1080,1018,50,49
+2026-07-10,6,Vendor F,Annotation,18,17,129.5,1080,1019,50,49
+2026-07-13,7,Vendor F,Annotation,18,17,125.5,1080,1063,53,52
+2026-07-14,7,Vendor F,Annotation,18,17,130.9,1080,1012,50,49
+2026-07-15,7,Vendor F,Annotation,18,17,128.0,1080,1006,50,49
+2026-07-16,7,Vendor F,Annotation,18,17,128.1,1080,1026,51,50
+2026-07-17,7,Vendor F,Annotation,18,17,128.4,1080,1002,50,50
+2026-07-20,8,Vendor F,Annotation,18,17,126.5,1080,1022,51,51
+2026-07-21,8,Vendor F,Annotation,18,18,135.1,1080,1052,52,52
+2026-07-22,8,Vendor F,Annotation,18,18,135.3,1080,1073,53,52
+2026-07-23,8,Vendor F,Annotation,18,18,145.6,1080,992,49,45
+2026-07-24,8,Vendor F,Annotation,18,17,127.8,1080,1044,52,48
+2026-07-27,9,Vendor F,Annotation,18,17,131.0,1080,983,49,48
+2026-07-28,9,Vendor F,Annotation,18,17,128.7,1080,1007,50,47
+2026-07-29,9,Vendor F,Annotation,18,17,124.0,1080,977,48,48
+2026-07-30,9,Vendor F,Annotation,18,17,132.0,1080,986,49,49
+2026-07-31,9,Vendor F,Annotation,18,17,130.7,1080,982,49,48
+2026-08-03,10,Vendor F,Annotation,18,17,128.2,1080,1005,50,49
+2026-08-04,10,Vendor F,Annotation,18,17,135.1,1080,979,48,48
+2026-08-05,10,Vendor F,Annotation,18,17,127.5,1080,1009,50,50
+2026-08-06,10,Vendor F,Annotation,18,18,135.3,1080,1085,54,50
+2026-08-07,10,Vendor F,Annotation,18,17,127.7,1080,1027,51,49
+2026-08-10,11,Vendor F,Annotation,18,18,140.8,1080,1061,53,53
+2026-08-11,11,Vendor F,Annotation,18,17,133.0,1080,1013,50,48
+2026-08-12,11,Vendor F,Annotation,18,18,136.4,1080,1069,53,51
+2026-08-13,11,Vendor F,Annotation,18,17,135.3,1080,1050,52,51
+2026-08-14,11,Vendor F,Annotation,18,17,134.2,1080,996,49,48
+2026-08-17,12,Vendor F,Annotation,18,17,131.0,1080,1030,51,49
+2026-08-18,12,Vendor F,Annotation,18,17,127.9,1080,1041,52,51
+2026-08-19,12,Vendor F,Annotation,18,17,129.0,1080,1034,51,47
+2026-08-20,12,Vendor F,Annotation,18,18,142.4,1080,1108,55,53
+2026-08-21,12,Vendor F,Annotation,18,18,135.5,1080,1059,52,52
+2026-08-24,13,Vendor F,Annotation,18,18,131.8,1080,1096,54,54
+2026-08-25,13,Vendor F,Annotation,18,17,125.2,1080,1053,52,49
+2026-08-26,13,Vendor F,Annotation,18,17,134.5,1080,1055,52,50
+2026-08-27,13,Vendor F,Annotation,18,18,135.5,1080,1044,52,48
+2026-08-28,13,Vendor F,Annotation,18,17,127.1,1080,1042,52,52
+2026-08-31,14,Vendor F,Annotation,18,17,129.4,1080,1078,53,51
+2026-09-01,14,Vendor F,Annotation,18,17,134.4,1080,1005,50,50
+2026-09-02,14,Vendor F,Annotation,18,17,131.5,1080,1006,50,47
+2026-09-03,14,Vendor F,Annotation,18,17,127.9,1080,1030,51,49
+2026-09-04,14,Vendor F,Annotation,18,17,130.0,1080,1021,51,51
+2026-09-07,15,Vendor F,Annotation,18,17,127.1,1080,1016,50,47
+2026-09-08,15,Vendor F,Annotation,18,18,137.8,1080,1117,55,52
+2026-09-09,15,Vendor F,Annotation,18,17,124.5,1080,1012,50,49
+2026-09-10,15,Vendor F,Annotation,18,17,130.6,1080,1020,51,51
+2026-09-11,15,Vendor F,Annotation,18,18,136.4,1080,1137,56,52
+2026-09-14,16,Vendor F,Annotation,18,17,128.1,1080,1039,51,46
+2026-09-15,16,Vendor F,Annotation,18,16,125.7,1080,995,49,49
+2026-09-16,16,Vendor F,Annotation,18,17,127.8,1080,1020,51,50
+2026-09-17,16,Vendor F,Annotation,18,18,138.5,1080,1079,53,50
+2026-09-18,16,Vendor F,Annotation,18,17,128.2,1080,1034,51,51
+2026-09-21,17,Vendor F,Annotation,18,17,124.3,1080,1053,52,51
+2026-09-22,17,Vendor F,Annotation,18,17,128.7,1080,982,49,48
+2026-09-23,17,Vendor F,Annotation,18,17,129.2,1080,1023,51,51
+2026-09-24,17,Vendor F,Annotation,18,17,127.9,1080,1013,50,50
+2026-09-25,17,Vendor F,Annotation,18,17,129.1,1080,1050,52,48
+2026-09-28,18,Vendor F,Annotation,18,17,132.4,1080,1017,50,49
+2026-09-29,18,Vendor F,Annotation,18,17,125.1,1080,988,49,43
+2026-09-30,18,Vendor F,Annotation,18,18,134.2,1080,1095,54,51
+2026-10-01,18,Vendor F,Annotation,18,17,129.3,1080,1021,51,51
+2026-10-02,18,Vendor F,Annotation,18,17,131.5,1080,1085,54,51
+2026-10-05,19,Vendor F,Annotation,18,17,127.8,1080,1009,50,49
+2026-10-06,19,Vendor F,Annotation,18,17,128.5,1080,1052,52,51
+2026-10-07,19,Vendor F,Annotation,18,17,128.4,1080,996,49,48
+2026-10-08,19,Vendor F,Annotation,18,17,129.6,1080,1025,51,50
+2026-10-09,19,Vendor F,Annotation,18,17,127.3,1080,1014,50,48
+2026-10-12,20,Vendor F,Annotation,18,15,112.3,1080,909,45,42
+2026-10-13,20,Vendor F,Annotation,18,16,124.0,1080,999,49,48
+2026-10-14,20,Vendor F,Annotation,18,16,124.6,1080,980,49,49
+2026-10-15,20,Vendor F,Annotation,18,15,115.9,1080,880,44,44
+2026-10-16,20,Vendor F,Annotation,18,16,120.9,1080,973,48,47
+2026-10-19,21,Vendor F,Annotation,18,16,117.6,1080,1029,51,49
+2026-10-20,21,Vendor F,Annotation,18,16,117.9,1080,951,47,42
+2026-10-21,21,Vendor F,Annotation,18,16,123.3,1080,1016,50,46
+2026-10-22,21,Vendor F,Annotation,18,15,112.7,1080,867,43,42
+2026-10-23,21,Vendor F,Annotation,18,15,116.2,1080,882,44,44
+2026-10-26,22,Vendor F,Annotation,18,16,120.7,1080,960,48,46
+2026-10-27,22,Vendor F,Annotation,18,15,110.9,1080,902,45,42
+2026-10-28,22,Vendor F,Annotation,18,15,111.8,1080,894,44,42
+2026-10-29,22,Vendor F,Annotation,18,15,109.3,1080,890,44,43
+2026-10-30,22,Vendor F,Annotation,18,15,112.8,1080,889,44,43
+2026-11-02,23,Vendor F,Annotation,18,16,123.2,1080,936,46,44
+2026-11-03,23,Vendor F,Annotation,18,16,119.7,1080,982,49,45
+2026-11-04,23,Vendor F,Annotation,18,16,122.2,1080,952,47,47
+2026-11-05,23,Vendor F,Annotation,18,16,121.9,1080,948,47,46
+2026-11-06,23,Vendor F,Annotation,18,16,119.0,1080,991,49,48
+2026-11-09,24,Vendor F,Annotation,18,18,129.1,1080,1145,57,57
+2026-11-10,24,Vendor F,Annotation,18,17,131.7,1080,1028,51,51
+2026-11-11,24,Vendor F,Annotation,18,18,138.7,1080,1143,57,56
+2026-11-12,24,Vendor F,Annotation,18,18,134.7,1080,1128,56,55
+2026-11-13,24,Vendor F,Annotation,18,17,131.3,1080,1012,50,48
+2026-11-16,25,Vendor F,Annotation,18,18,129.0,1080,1077,53,51
+2026-11-17,25,Vendor F,Annotation,18,18,135.5,1080,1081,54,53
+2026-11-18,25,Vendor F,Annotation,18,17,128.1,1080,992,49,47
+2026-11-19,25,Vendor F,Annotation,18,18,136.3,1080,1108,55,55
+2026-11-20,25,Vendor F,Annotation,18,17,127.0,1080,1045,52,49
+2026-11-23,26,Vendor F,Annotation,18,17,132.0,1080,1003,50,50
+2026-11-24,26,Vendor F,Annotation,18,17,129.0,1080,1014,50,49
+2026-11-25,26,Vendor F,Annotation,18,17,131.1,1080,1051,52,52
+2026-11-26,26,Vendor F,Annotation,18,17,130.4,1080,1037,51,50
+2026-11-27,26,Vendor F,Annotation,18,18,141.0,1080,1086,54,54
+2026-06-01,1,Vendor F,Model evaluation,10,10,73.7,600,593,29,27
+2026-06-02,1,Vendor F,Model evaluation,10,10,72.7,600,606,30,29
+2026-06-03,1,Vendor F,Model evaluation,10,10,74.4,600,586,29,29
+2026-06-04,1,Vendor F,Model evaluation,10,10,75.6,600,592,29,28
+2026-06-05,1,Vendor F,Model evaluation,10,9,67.4,600,593,29,29
+2026-06-08,2,Vendor F,Model evaluation,10,10,74.2,600,616,30,28
+2026-06-09,2,Vendor F,Model evaluation,10,10,77.1,600,617,30,30
+2026-06-10,2,Vendor F,Model evaluation,10,10,78.4,600,602,30,29
+2026-06-11,2,Vendor F,Model evaluation,10,10,76.5,600,602,30,30
+2026-06-12,2,Vendor F,Model evaluation,10,10,75.2,600,606,30,30
+2026-06-15,3,Vendor F,Model evaluation,10,10,76.3,600,575,28,28
+2026-06-16,3,Vendor F,Model evaluation,10,10,75.3,600,591,29,29
+2026-06-17,3,Vendor F,Model evaluation,10,10,75.8,600,611,30,30
+2026-06-18,3,Vendor F,Model evaluation,10,10,75.1,600,604,30,29
+2026-06-19,3,Vendor F,Model evaluation,10,10,77.4,600,583,29,27
+2026-06-22,4,Vendor F,Model evaluation,10,9,70.2,600,524,26,24
+2026-06-23,4,Vendor F,Model evaluation,10,10,75.6,600,581,29,29
+2026-06-24,4,Vendor F,Model evaluation,10,10,77.1,600,601,30,30
+2026-06-25,4,Vendor F,Model evaluation,10,10,77.5,600,587,29,29
+2026-06-26,4,Vendor F,Model evaluation,10,9,68.7,600,533,26,25
+2026-06-29,5,Vendor F,Model evaluation,10,9,67.7,600,538,26,21
+2026-06-30,5,Vendor F,Model evaluation,10,10,77.3,600,598,29,29
+2026-07-01,5,Vendor F,Model evaluation,10,9,68.6,600,519,25,24
+2026-07-02,5,Vendor F,Model evaluation,10,10,75.3,600,619,30,29
+2026-07-03,5,Vendor F,Model evaluation,10,10,78.3,600,629,31,30
+2026-07-06,6,Vendor F,Model evaluation,10,10,78.2,600,583,29,29
+2026-07-07,6,Vendor F,Model evaluation,10,9,69.2,600,518,25,24
+2026-07-08,6,Vendor F,Model evaluation,10,10,74.1,600,591,29,29
+2026-07-09,6,Vendor F,Model evaluation,10,10,75.4,600,630,31,31
+2026-07-10,6,Vendor F,Model evaluation,10,9,68.5,600,559,27,27
+2026-07-13,7,Vendor F,Model evaluation,10,10,76.8,600,590,29,29
+2026-07-14,7,Vendor F,Model evaluation,10,10,77.1,600,612,30,29
+2026-07-15,7,Vendor F,Model evaluation,10,9,67.3,600,575,28,27
+2026-07-16,7,Vendor F,Model evaluation,10,10,74.1,600,591,29,29
+2026-07-17,7,Vendor F,Model evaluation,10,9,69.4,600,533,26,26
+2026-07-20,8,Vendor F,Model evaluation,10,10,79.6,600,584,29,28
+2026-07-21,8,Vendor F,Model evaluation,10,9,68.9,600,536,26,25
+2026-07-22,8,Vendor F,Model evaluation,10,10,76.3,600,589,29,29
+2026-07-23,8,Vendor F,Model evaluation,10,10,75.1,600,605,30,23
+2026-07-24,8,Vendor F,Model evaluation,10,10,74.5,600,594,29,29
+2026-07-27,9,Vendor F,Model evaluation,10,10,76.4,600,591,29,28
+2026-07-28,9,Vendor F,Model evaluation,10,10,74.1,600,595,29,26
+2026-07-29,9,Vendor F,Model evaluation,10,10,77.7,600,623,31,31
+2026-07-30,9,Vendor F,Model evaluation,10,10,73.9,600,620,31,29
+2026-07-31,9,Vendor F,Model evaluation,10,10,79.9,600,597,29,29
+2026-08-03,10,Vendor F,Model evaluation,10,9,67.5,600,523,26,25
+2026-08-04,10,Vendor F,Model evaluation,10,10,76.1,600,610,30,30
+2026-08-05,10,Vendor F,Model evaluation,10,10,77.1,600,611,30,30
+2026-08-06,10,Vendor F,Model evaluation,10,9,68.5,600,543,27,27
+2026-08-07,10,Vendor F,Model evaluation,10,10,73.3,600,612,30,29
+2026-08-10,11,Vendor F,Model evaluation,10,10,78.5,600,599,29,28
+2026-08-11,11,Vendor F,Model evaluation,10,10,78.7,600,611,30,30
+2026-08-12,11,Vendor F,Model evaluation,10,9,66.8,600,536,26,26
+2026-08-13,11,Vendor F,Model evaluation,10,9,66.0,600,535,26,26
+2026-08-14,11,Vendor F,Model evaluation,10,10,75.1,600,619,30,28
+2026-08-17,12,Vendor F,Model evaluation,10,10,73.2,600,598,29,27
+2026-08-18,12,Vendor F,Model evaluation,10,9,69.1,600,518,25,25
+2026-08-19,12,Vendor F,Model evaluation,10,10,74.5,600,600,30,26
+2026-08-20,12,Vendor F,Model evaluation,10,9,66.8,600,585,29,27
+2026-08-21,12,Vendor F,Model evaluation,10,10,70.5,600,604,30,29
+2026-08-24,13,Vendor F,Model evaluation,10,10,77.8,600,568,28,27
+2026-08-25,13,Vendor F,Model evaluation,10,9,67.9,600,519,25,25
+2026-08-26,13,Vendor F,Model evaluation,10,10,76.4,600,603,30,29
+2026-08-27,13,Vendor F,Model evaluation,10,10,75.7,600,618,30,29
+2026-08-28,13,Vendor F,Model evaluation,10,10,77.5,600,582,29,29
+2026-08-31,14,Vendor F,Model evaluation,10,10,74.5,600,621,31,29
+2026-09-01,14,Vendor F,Model evaluation,10,10,73.8,600,598,29,28
+2026-09-02,14,Vendor F,Model evaluation,10,10,78.3,600,600,30,27
+2026-09-03,14,Vendor F,Model evaluation,10,10,72.9,600,594,29,29
+2026-09-04,14,Vendor F,Model evaluation,10,10,74.7,600,599,29,29
+2026-09-07,15,Vendor F,Model evaluation,10,10,74.4,600,602,30,30
+2026-09-08,15,Vendor F,Model evaluation,10,10,76.3,600,614,30,30
+2026-09-09,15,Vendor F,Model evaluation,10,10,74.7,600,622,31,29
+2026-09-10,15,Vendor F,Model evaluation,10,10,71.3,600,589,29,28
+2026-09-11,15,Vendor F,Model evaluation,10,10,70.0,600,592,29,29
+2026-09-14,16,Vendor F,Model evaluation,10,10,75.6,600,597,29,27
+2026-09-15,16,Vendor F,Model evaluation,10,9,65.1,600,522,26,25
+2026-09-16,16,Vendor F,Model evaluation,10,10,75.0,600,567,28,28
+2026-09-17,16,Vendor F,Model evaluation,10,10,75.9,600,604,30,30
+2026-09-18,16,Vendor F,Model evaluation,10,9,67.1,600,527,26,26
+2026-09-21,17,Vendor F,Model evaluation,10,10,76.3,600,617,30,30
+2026-09-22,17,Vendor F,Model evaluation,10,10,76.9,600,572,28,27
+2026-09-23,17,Vendor F,Model evaluation,10,10,77.0,600,590,29,29
+2026-09-24,17,Vendor F,Model evaluation,10,10,77.2,600,630,31,30
+2026-09-25,17,Vendor F,Model evaluation,10,9,71.2,600,546,27,26
+2026-09-28,18,Vendor F,Model evaluation,10,10,73.4,600,596,29,29
+2026-09-29,18,Vendor F,Model evaluation,10,10,74.8,600,574,28,27
+2026-09-30,18,Vendor F,Model evaluation,10,10,77.5,600,608,30,30
+2026-10-01,18,Vendor F,Model evaluation,10,10,77.3,600,613,30,29
+2026-10-02,18,Vendor F,Model evaluation,10,10,75.0,600,607,30,29
+2026-10-05,19,Vendor F,Model evaluation,10,9,67.8,600,532,26,25
+2026-10-06,19,Vendor F,Model evaluation,10,10,78.5,600,609,30,29
+2026-10-07,19,Vendor F,Model evaluation,10,10,76.9,600,599,29,28
+2026-10-08,19,Vendor F,Model evaluation,10,10,78.7,600,599,29,28
+2026-10-09,19,Vendor F,Model evaluation,10,10,72.4,600,620,31,30
+2026-10-12,20,Vendor F,Model evaluation,10,8,58.9,600,508,25,24
+2026-10-13,20,Vendor F,Model evaluation,10,9,67.6,600,539,26,26
+2026-10-14,20,Vendor F,Model evaluation,10,8,60.2,600,493,24,24
+2026-10-15,20,Vendor F,Model evaluation,10,9,68.4,600,531,26,25
+2026-10-16,20,Vendor F,Model evaluation,10,8,63.8,600,479,23,23
+2026-10-19,21,Vendor F,Model evaluation,10,9,67.5,600,514,25,25
+2026-10-20,21,Vendor F,Model evaluation,10,9,67.9,600,562,28,28
+2026-10-21,21,Vendor F,Model evaluation,10,9,69.0,600,526,26,25
+2026-10-22,21,Vendor F,Model evaluation,10,8,60.5,600,475,23,23
+2026-10-23,21,Vendor F,Model evaluation,10,9,67.5,600,555,27,24
+2026-10-26,22,Vendor F,Model evaluation,10,9,67.7,600,543,27,27
+2026-10-27,22,Vendor F,Model evaluation,10,8,59.5,600,486,24,24
+2026-10-28,22,Vendor F,Model evaluation,10,9,68.1,600,509,25,24
+2026-10-29,22,Vendor F,Model evaluation,10,9,68.3,600,550,27,27
+2026-10-30,22,Vendor F,Model evaluation,10,9,68.5,600,543,27,26
+2026-11-02,23,Vendor F,Model evaluation,10,9,66.8,600,531,26,26
+2026-11-03,23,Vendor F,Model evaluation,10,8,62.3,600,510,25,24
+2026-11-04,23,Vendor F,Model evaluation,10,9,67.3,600,540,27,27
+2026-11-05,23,Vendor F,Model evaluation,10,9,67.7,600,527,26,26
+2026-11-06,23,Vendor F,Model evaluation,10,9,65.0,600,527,26,25
+2026-11-09,24,Vendor F,Model evaluation,10,10,76.5,600,585,29,29
+2026-11-10,24,Vendor F,Model evaluation,10,9,69.7,600,553,27,27
+2026-11-11,24,Vendor F,Model evaluation,10,10,75.0,600,611,30,28
+2026-11-12,24,Vendor F,Model evaluation,10,9,67.9,600,541,27,26
+2026-11-13,24,Vendor F,Model evaluation,10,9,67.4,600,525,26,25
+2026-11-16,25,Vendor F,Model evaluation,10,10,74.6,600,586,29,28
+2026-11-17,25,Vendor F,Model evaluation,10,10,75.8,600,574,28,28
+2026-11-18,25,Vendor F,Model evaluation,10,10,71.9,600,594,29,28
+2026-11-19,25,Vendor F,Model evaluation,10,10,77.3,600,580,29,29
+2026-11-20,25,Vendor F,Model evaluation,10,9,66.7,600,564,28,28
+2026-11-23,26,Vendor F,Model evaluation,10,10,75.9,600,610,30,29
+2026-11-24,26,Vendor F,Model evaluation,10,9,69.2,600,500,25,25
+2026-11-25,26,Vendor F,Model evaluation,10,10,73.4,600,578,28,28
+2026-11-26,26,Vendor F,Model evaluation,10,10,76.4,600,563,28,26
+2026-11-27,26,Vendor F,Model evaluation,10,10,77.1,600,604,30,29
