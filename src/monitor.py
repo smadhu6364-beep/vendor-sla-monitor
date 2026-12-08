@@ -65,11 +65,15 @@ def add_cusum(weekly: pd.DataFrame, k: float = 0.25, h: float = 5.0) -> pd.DataF
         g = g.sort_values("week").copy()
         z = (g["qa_rate"] - g["p_bar"]) / np.sqrt(g["p_bar"] * (1 - g["p_bar"]) / g["qa_n"])
         s, path = 0.0, []
+        alarms = []
         for zi in z:
             s = min(0.0, s + zi + k)
             path.append(s)
+            alarms.append(s < -h)
+            if s < -h and zi >= 0:   # signal given and the vendor is back on baseline:
+                s = 0.0              # restart, so a recovered vendor is not flagged for weeks
         g["cusum"] = path
-        g["cusum_alarm"] = g["cusum"] < -h
+        g["cusum_alarm"] = alarms
         out.append(g)
     return pd.concat(out, ignore_index=True)
 
@@ -102,6 +106,27 @@ def incidents(weekly: pd.DataFrame) -> pd.DataFrame:
     return df[keep].reset_index(drop=True)
 
 
+def add_impact(inc: pd.DataFrame, weekly: pd.DataFrame, ranking: pd.DataFrame) -> pd.DataFrame:
+    """Put a euro figure on each incident, using the vendor's cost per accepted task.
+
+    Quality: extra failed tasks vs the vendor's baseline rate, which must be redone.
+    Output:  tasks short of target in the incident weeks (work not delivered).
+    Attendance has no separate figure: its cost shows up as the output shortfall.
+    """
+    cpt = ranking.set_index("vendor")["cost_per_accepted_task_eur"]
+    vals = []
+    for r in inc.itertuples():
+        g = weekly[(weekly.vendor == r.vendor) & weekly.week.between(r.first_week, r.last_week)]
+        if r.issue.startswith("Quality"):
+            n = (g["tasks_done"] * (g["p_bar"] - g["qa_rate"]).clip(lower=0)).sum()
+        elif r.issue.startswith("Output"):
+            n = (g["tasks_target"] - g["tasks_done"]).clip(lower=0).sum()
+        else:
+            n = 0
+        vals.append(round(float(n * cpt[r.vendor]), 0))
+    return inc.assign(impact_eur=vals)
+
+
 def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dict:
     con = duckdb.connect()
     load(con, data_dir)
@@ -111,6 +136,7 @@ def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dic
     con.register("weekly", weekly)
     con.register("recon", recon)
     ranking = run_sql(con, "vendor_ranking.sql")
+    inc = add_impact(inc, weekly, ranking)
 
     inv_flags = recon[recon["needs_review"]]
     alerts = pd.concat([
@@ -118,8 +144,8 @@ def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dic
                                               else f"weeks {r.first_week}-{r.last_week}", axis=1)),
         pd.DataFrame(dict(vendor=inv_flags["vendor"], issue="Invoice hours above log (>2%)",
                           detail=inv_flags["month"] + ": +" + (inv_flags["hours_variance"] * 100).round(1).astype(str)
-                          + "% (EUR " + inv_flags["overbilled_eur"].astype(str) + ")")),
-    ], ignore_index=True)[["vendor", "issue", "detail"]]
+                          + "%", impact_eur=inv_flags["overbilled_eur"].round(0))),
+    ], ignore_index=True)[["vendor", "issue", "detail", "impact_eur"]].sort_values("impact_eur", ascending=False, ignore_index=True)
 
     out_dir.mkdir(exist_ok=True)
     alerts.to_csv(out_dir / "alerts.csv", index=False)

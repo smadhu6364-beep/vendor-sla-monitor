@@ -106,3 +106,16 @@ def test_ranking_is_complete_and_shows_disputed_money(result):
     assert all(0 <= r["score"] <= 100 for r in rk.values())
     assert rk["Vendor B"]["disputed_eur"] == pytest.approx(5973.75, abs=0.5)
     assert all(r["cost_per_accepted_task_eur"] > 0 for r in rk.values())
+
+
+def test_every_alert_has_a_euro_figure_and_is_sorted(result):
+    _, alerts = result
+    assert alerts["impact_eur"].notna().all()
+    assert list(alerts["impact_eur"]) == sorted(alerts["impact_eur"], reverse=True)
+    backlog = alerts[(alerts.vendor == "Vendor E") & alerts.issue.str.startswith("Output")]
+    assert backlog["impact_eur"].iloc[0] > 0
+
+
+def test_cusum_stops_after_vendor_recovers(result):
+    _, alerts = result
+    assert max(weeks_flagged(alerts, "Vendor C", "Quality drifting down (CUSUM)")) <= 19
