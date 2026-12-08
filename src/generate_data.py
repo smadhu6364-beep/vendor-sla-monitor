@@ -46,7 +46,7 @@ def build_daily(rng: np.random.Generator) -> pd.DataFrame:
         for ws, vol in WORKSTREAMS.items():
             for d in dates:
                 week = (d - dates[0]).days // 7 + 1
-                weekend = d.dayofweek >= 5
+                weekend = d.day_of_week >= 5
                 hc_planned = 0 if weekend else int(hc * vol)
                 if hc_planned == 0:
                     continue                      # vendors work Mon-Fri only
