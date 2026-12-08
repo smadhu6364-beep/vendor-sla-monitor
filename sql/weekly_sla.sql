@@ -14,7 +14,9 @@ WITH weekly AS (
         SUM(qa_sampled)                             AS qa_n,
         SUM(tasks_done)::DOUBLE / SUM(tasks_target) AS output_rate,
         SUM(hc_present)::DOUBLE / SUM(hc_planned)   AS attendance_rate,
-        SUM(hours_logged)                           AS hours_logged
+        SUM(hours_logged)                           AS hours_logged,
+        SUM(tasks_done)                             AS tasks_done,
+        SUM(tasks_target)                           AS tasks_target
     FROM daily_ops
     GROUP BY vendor, week
 )
