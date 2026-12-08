@@ -40,17 +40,18 @@ select{font:inherit;padding:4px 8px;border-radius:6px;border:1px solid var(--lin
 footer{color:var(--muted);font-size:.85rem}
 </style>
 <div class="wrap">
- <header><span class="tag">Simulated data · Jun–Nov 2026</span>
+ <header><span class="tag">Simulated data Â· Junâ€“Nov 2026</span>
   <h1>Vendor SLA Monitor</h1>
-  <p class="sub">Six outsourced data-labelling vendors, 26 weeks. DuckDB SQL computes each vendor's weekly SLA scorecard, a p-chart flags unusual quality drops, and invoices are reconciled against our own hours log before payment.</p></header>
+  <p class="sub">Six outsourced data-labelling vendors, 26 weeks. DuckDB SQL scores each vendor weekly, a p-chart and a CUSUM catch sudden and slow quality drops, invoices are reconciled against our own hours log, and every incident gets a euro cost.</p></header>
  <section class="kpis" id="kpis"></section>
- <section class="card"><h2>Alerts raised</h2><div class="scroll"><table id="alerts"></table></div></section>
+ <section class="card"><h2>Incidents, costliest first</h2><p class="sub" style="margin:0 0 8px">One row per problem. "Caught by" shows which checks fired; the euro figure is counted once.</p><div class="scroll"><table id="alerts"></table></div></section>
+ <section class="card"><h2>Vendor ranking</h2><p class="sub" style="margin:0 0 8px">Score = share of weeks each SLA was met (quality 40, output 30, billing 20, attendance 10). Note the top-ranked vendor also has the disputed invoice: a score alone can hide it.</p><div class="scroll"><table id="rank"></table></div></section>
  <section class="card"><div class="row"><h2>QA pass rate vs control limit</h2><select id="v"></select></div>
-  <p class="sub" style="margin:0 0 8px">Red points fall below the lower control limit (3σ under the vendor's own baseline, weeks 1–8) or the 95% SLA.</p>
+  <p class="sub" style="margin:0 0 8px">Red points fall below the lower control limit (3Ïƒ under the vendor's own baseline, weeks 1â€“8) or the 95% SLA.</p>
   <div style="position:relative;height:300px"><canvas id="qa"></canvas></div></section>
  <section class="card"><h2>Output vs target, by week</h2><p class="sub" style="margin:0 0 8px">Weekly tasks done as % of target. Below 98% is shaded.</p><div class="scroll"><table class="hm" id="hm"></table></div></section>
  <section class="card"><h2>Invoice reconciliation</h2><div class="scroll"><table id="inv"></table></div></section>
- <footer>Built by Madhu Sudhan Srinivas · Python, DuckDB SQL, pytest · Data is simulated with planted issues; the monitor finds them without being told where they are.</footer>
+ <footer>Built by Madhu Sudhan Srinivas Â· Python, DuckDB SQL, pytest Â· Data is simulated with planted issues; the monitor finds them without being told where they are.</footer>
 </div>
 <script>
 const D=__DATA__;
@@ -58,9 +59,10 @@ const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim
 const pct=x=>(x*100).toFixed(1)+'%';
 const vendors=[...new Set(D.weekly.map(r=>r.vendor))];
 const over=D.invoices.filter(r=>r.needs_review).reduce((s,r)=>s+r.overbilled_eur,0);
-const kp=[[vendors.length,'vendors monitored'],[Math.max(...D.weekly.map(r=>r.week)),'weeks of data'],[D.alerts.length,'alerts raised'],['€'+over.toLocaleString('en-IE',{maximumFractionDigits:0}),'over-billing caught']];
+const kp=[[vendors.length,'vendors monitored'],[Math.max(...D.weekly.map(r=>r.week)),'weeks of data'],[D.alerts.length,'alerts raised'],['â‚¬'+over.toLocaleString('en-IE',{maximumFractionDigits:0}),'over-billing caught']];
 document.getElementById('kpis').innerHTML=kp.map(([k,l])=>`<div class="card"><div class="k">${k}</div><div class="kl">${l}</div></div>`).join('');
-document.getElementById('alerts').innerHTML='<tr><th>Vendor</th><th>Issue</th><th>When</th></tr>'+D.alerts.map(a=>`<tr><td>${a.vendor}</td><td>${a.issue}</td><td>${a.detail}</td></tr>`).join('');
+document.getElementById('alerts').innerHTML='<tr><th>Vendor</th><th>Issue</th><th>When</th><th>Caught by</th><th style="text-align:right">Cost</th></tr>'+D.alerts.map(a=>`<tr><td>${a.vendor}</td><td>${a.issue}</td><td>${a.detail}</td><td>${a.caught_by}</td><td style="text-align:right" class="${a.impact_eur>0?'bad':''}">${a.impact_eur>0?eur(a.impact_eur):'–'}</td></tr>`).join('');
+document.getElementById('rank').innerHTML='<tr><th>#</th><th>Vendor</th><th style="text-align:right">Score</th><th style="text-align:right">Quality</th><th style="text-align:right">Output</th><th style="text-align:right">Billing</th><th style="text-align:right">Attendance</th><th style="text-align:right">€ per accepted task</th><th style="text-align:right">Disputed</th></tr>'+D.ranking.map(r=>`<tr><td>${r.rank}</td><td>${r.vendor}</td><td style="text-align:right">${r.score.toFixed(1)}</td>${['quality_share','output_share','billing_share','attendance_share'].map(k=>`<td style="text-align:right">${Math.round(r[k]*100)}%</td>`).join('')}<td style="text-align:right">€${r.cost_per_accepted_task_eur.toFixed(2)}</td><td style="text-align:right" class="${r.disputed_eur>0?'bad':''}">${r.disputed_eur>0?eur(r.disputed_eur):'–'}</td></tr>`).join('');
 const sel=document.getElementById('v');sel.innerHTML=vendors.map(v=>`<option>${v}</option>`).join('');sel.value='Vendor C';
 let chart;
 function draw(){const g=D.weekly.filter(r=>r.vendor===sel.value);if(chart)chart.destroy();
@@ -73,7 +75,7 @@ function draw(){const g=D.weekly.filter(r=>r.vendor===sel.value);if(chart)chart.
 sel.onchange=draw;draw();
 const weeks=[...new Set(D.weekly.map(r=>r.week))];
 document.getElementById('hm').innerHTML='<tr><th></th>'+weeks.map(w=>`<th>${w}</th>`).join('')+'</tr>'+vendors.map(v=>'<tr><th>'+v+'</th>'+weeks.map(w=>{const r=D.weekly.find(x=>x.vendor===v&&x.week===w);const low=r.output_rate<.98;return `<td style="${low?'background:var(--band);color:var(--bad)':''}">${Math.round(r.output_rate*100)}</td>`}).join('')+'</tr>').join('');
-document.getElementById('inv').innerHTML='<tr><th>Vendor</th><th>Month</th><th>Hours logged</th><th>Hours invoiced</th><th>Variance</th><th>Status</th></tr>'+D.invoices.map(r=>`<tr><td>${r.vendor}</td><td>${r.month}</td><td>${r.hours_logged.toFixed(1)}</td><td>${r.hours_invoiced.toFixed(1)}</td><td class="${r.needs_review?'bad':''}">${(r.hours_variance*100).toFixed(1)}%</td><td class="${r.needs_review?'bad':'ok'}">${r.needs_review?'Review: €'+r.overbilled_eur.toLocaleString('en-IE'):'OK'}</td></tr>`).join('');
+document.getElementById('inv').innerHTML='<tr><th>Vendor</th><th>Month</th><th>Hours logged</th><th>Hours invoiced</th><th>Variance</th><th>Status</th></tr>'+D.invoices.map(r=>`<tr><td>${r.vendor}</td><td>${r.month}</td><td>${r.hours_logged.toFixed(1)}</td><td>${r.hours_invoiced.toFixed(1)}</td><td class="${r.needs_review?'bad':''}">${(r.hours_variance*100).toFixed(1)}%</td><td class="${r.needs_review?'bad':'ok'}">${r.needs_review?'Review: â‚¬'+r.overbilled_eur.toLocaleString('en-IE'):'OK'}</td></tr>`).join('');
 </script>
 """
 
