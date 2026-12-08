@@ -48,11 +48,38 @@ def add_p_chart(weekly: pd.DataFrame) -> pd.DataFrame:
     return pd.concat(out, ignore_index=True)
 
 
+def add_cusum(weekly: pd.DataFrame, k: float = 0.25, h: float = 5.0) -> pd.DataFrame:
+    """Lower one-sided CUSUM on each vendor's standardised weekly QA rate.
+
+    z = (qa_rate - p_bar) / sqrt(p_bar(1 - p_bar) / n). The running sum
+    S = min(0, S + z + k) only moves down when weeks keep coming in below
+    baseline, so many small drops add up. Alarm when S < -h.
+    k=0.25 targets small shifts (k is half the shift to detect, in sigmas);
+    h=5 means one bad week alone cannot trigger it. On this data it catches
+    Vendor C and Vendor D but ignores Vendor A's one-off week-16 dip, which
+    the p-chart flags: fewer false alarms, not earlier ones (week 19 for D,
+    same as the p-chart, because a strong week 13 resets the sum).
+    """
+    out = []
+    for _, g in weekly.groupby("vendor"):
+        g = g.sort_values("week").copy()
+        z = (g["qa_rate"] - g["p_bar"]) / np.sqrt(g["p_bar"] * (1 - g["p_bar"]) / g["qa_n"])
+        s, path = 0.0, []
+        for zi in z:
+            s = min(0.0, s + zi + k)
+            path.append(s)
+        g["cusum"] = path
+        g["cusum_alarm"] = g["cusum"] < -h
+        out.append(g)
+    return pd.concat(out, ignore_index=True)
+
+
 def incidents(weekly: pd.DataFrame) -> pd.DataFrame:
     """Turn week-level breaches into incidents (runs of consecutive weeks)."""
     checks = {
         "Quality below 95% SLA": ~weekly["quality_met"],
         "Quality out of control (p-chart)": weekly["qa_out_of_control"],
+        "Quality drifting down (CUSUM)": weekly["cusum_alarm"],
         "Output below 98% of target": ~weekly["output_met"],
         "Attendance below 92%": ~weekly["attendance_met"],
     }
@@ -78,7 +105,7 @@ def incidents(weekly: pd.DataFrame) -> pd.DataFrame:
 def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dict:
     con = duckdb.connect()
     load(con, data_dir)
-    weekly = add_p_chart(run_sql(con, "weekly_sla.sql"))
+    weekly = add_cusum(add_p_chart(run_sql(con, "weekly_sla.sql")))
     recon = run_sql(con, "invoice_reconciliation.sql")
     inc = incidents(weekly)
 

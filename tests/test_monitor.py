@@ -85,3 +85,15 @@ def test_single_week_output_dip_is_ignored():
                            "quality_met": [True] * 4, "qa_out_of_control": [False] * 4,
                            "output_met": [True, False, True, True], "attendance_met": [True] * 4})
     assert monitor.incidents(weekly).empty
+
+
+def test_cusum_catches_drift_and_ignores_one_off_dip(result):
+    _, alerts = result
+    cusum = set(alerts[alerts.issue == "Quality drifting down (CUSUM)"].vendor)
+    assert {"Vendor C", "Vendor D"} <= cusum
+    assert "Vendor A" not in cusum
+
+
+def test_drift_caught_by_p_chart(result):
+    _, alerts = result
+    assert weeks_flagged(alerts, "Vendor D", "Quality out of control (p-chart)")
