@@ -33,8 +33,9 @@ def weeks_flagged(alerts, vendor, issue):
 def test_quality_dip_caught(result):
     _, alerts = result
     planted = set(gen.PLANTED["quality_dip"]["weeks"])
-    assert planted <= weeks_flagged(alerts, "Vendor C", "Quality out of control (p-chart)")
-    assert planted <= weeks_flagged(alerts, "Vendor C", "Quality below 95% SLA")
+    assert planted <= weeks_flagged(alerts, "Vendor C", "Quality drop")
+    row = alerts[(alerts.vendor == "Vendor C") & (alerts.issue == "Quality drop")].iloc[0]
+    assert row.caught_by == "SLA, p-chart, CUSUM"
 
 
 def test_attendance_drop_caught(result):
@@ -89,14 +90,16 @@ def test_single_week_output_dip_is_ignored():
 
 def test_cusum_catches_drift_and_ignores_one_off_dip(result):
     _, alerts = result
-    cusum = set(alerts[alerts.issue == "Quality drifting down (CUSUM)"].vendor)
+    q = alerts[alerts.issue == "Quality drop"]
+    cusum = set(q[q.caught_by.str.contains("CUSUM")].vendor)
     assert {"Vendor C", "Vendor D"} <= cusum
     assert "Vendor A" not in cusum
 
 
 def test_drift_caught_by_p_chart(result):
     _, alerts = result
-    assert weeks_flagged(alerts, "Vendor D", "Quality out of control (p-chart)")
+    row = alerts[(alerts.vendor == "Vendor D") & (alerts.issue == "Quality drop")].iloc[0]
+    assert "p-chart" in row.caught_by
 
 
 def test_ranking_is_complete_and_shows_disputed_money(result):
@@ -118,4 +121,10 @@ def test_every_alert_has_a_euro_figure_and_is_sorted(result):
 
 def test_cusum_stops_after_vendor_recovers(result):
     _, alerts = result
-    assert max(weeks_flagged(alerts, "Vendor C", "Quality drifting down (CUSUM)")) <= 19
+    assert max(weeks_flagged(alerts, "Vendor C", "Quality drop")) <= 19
+
+
+def test_one_quality_problem_is_one_alert(result):
+    _, alerts = result
+    q = alerts[alerts.issue == "Quality drop"]
+    assert q.groupby("vendor").size().max() == 1

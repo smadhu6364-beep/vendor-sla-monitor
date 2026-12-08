@@ -127,6 +127,39 @@ def add_impact(inc: pd.DataFrame, weekly: pd.DataFrame, ranking: pd.DataFrame) -
     return inc.assign(impact_eur=vals)
 
 
+DETECTOR = {"Quality below 95% SLA": "SLA", "Quality out of control (p-chart)": "p-chart",
+            "Quality drifting down (CUSUM)": "CUSUM"}
+
+
+def merge_quality(inc: pd.DataFrame) -> pd.DataFrame:
+    """One quality problem can trip the SLA check, the p-chart and CUSUM at once.
+    Merge overlapping quality incidents per vendor into a single row that lists
+    which detectors caught it, so its cost is counted once (the largest estimate)."""
+    q = inc[inc.issue.isin(DETECTOR)].sort_values(["vendor", "first_week"])
+    rest = inc[~inc.issue.isin(DETECTOR)].assign(caught_by=lambda d: d.issue.map(
+        lambda i: "SLA" if "below" in i else "rule"))
+    merged = []
+    for vendor, g in q.groupby("vendor"):
+        cur = None
+        for r in g.itertuples():
+            if cur and r.first_week <= cur["last_week"] + 1:
+                cur["last_week"] = max(cur["last_week"], r.last_week)
+                cur["impact_eur"] = max(cur["impact_eur"], r.impact_eur)
+                cur["by"].add(DETECTOR[r.issue])
+            else:
+                if cur:
+                    merged.append(cur)
+                cur = dict(vendor=vendor, first_week=r.first_week, last_week=r.last_week,
+                           impact_eur=r.impact_eur, by={DETECTOR[r.issue]})
+        merged.append(cur)
+    order = ["SLA", "p-chart", "CUSUM"]
+    mq = pd.DataFrame([dict(vendor=m["vendor"], issue="Quality drop", first_week=m["first_week"],
+                            last_week=m["last_week"], weeks=m["last_week"] - m["first_week"] + 1,
+                            impact_eur=m["impact_eur"],
+                            caught_by=", ".join(d for d in order if d in m["by"])) for m in merged])
+    return pd.concat([mq, rest], ignore_index=True)
+
+
 def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dict:
     con = duckdb.connect()
     load(con, data_dir)
@@ -136,16 +169,16 @@ def main(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "output") -> dic
     con.register("weekly", weekly)
     con.register("recon", recon)
     ranking = run_sql(con, "vendor_ranking.sql")
-    inc = add_impact(inc, weekly, ranking)
+    inc = merge_quality(add_impact(inc, weekly, ranking))
 
     inv_flags = recon[recon["needs_review"]]
     alerts = pd.concat([
         inc.assign(detail=lambda d: d.apply(lambda r: f"week {r.first_week}" if r.first_week == r.last_week
                                               else f"weeks {r.first_week}-{r.last_week}", axis=1)),
-        pd.DataFrame(dict(vendor=inv_flags["vendor"], issue="Invoice hours above log (>2%)",
+        pd.DataFrame(dict(vendor=inv_flags["vendor"], issue="Invoice hours above log (>2%)", caught_by="reconciliation",
                           detail=inv_flags["month"] + ": +" + (inv_flags["hours_variance"] * 100).round(1).astype(str)
                           + "%", impact_eur=inv_flags["overbilled_eur"].round(0))),
-    ], ignore_index=True)[["vendor", "issue", "detail", "impact_eur"]].sort_values("impact_eur", ascending=False, ignore_index=True)
+    ], ignore_index=True)[["vendor", "issue", "detail", "caught_by", "impact_eur"]].sort_values("impact_eur", ascending=False, ignore_index=True)
 
     out_dir.mkdir(exist_ok=True)
     alerts.to_csv(out_dir / "alerts.csv", index=False)
