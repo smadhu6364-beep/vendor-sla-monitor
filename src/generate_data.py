@@ -36,6 +36,9 @@ PLANTED = {
     "backlog":       {"vendor": "Vendor E", "month": "2026-10"},      # output 12% short
     "attendance":    {"vendor": "Vendor F", "weeks": range(20, 24)},  # staff no-shows
     "over_invoice":  {"vendor": "Vendor B", "month": "2026-09"},      # bills 7% extra hours
+    # Slow decline: QA slips 0.35 pts a week from week 12. Too gradual for a
+    # single-week check to notice early; this is what CUSUM is for.
+    "drift":         {"vendor": "Vendor D", "from_week": 12, "per_week": 0.0035},
 }
 
 
@@ -66,6 +69,9 @@ def build_daily(rng: np.random.Generator) -> pd.DataFrame:
                 qa = qa_base + rng.normal(0, 0.006)
                 if vendor == PLANTED["quality_dip"]["vendor"] and week in PLANTED["quality_dip"]["weeks"]:
                     qa -= 0.06
+                dr = PLANTED["drift"]
+                if vendor == dr["vendor"] and week >= dr["from_week"]:
+                    qa -= dr["per_week"] * (week - dr["from_week"] + 1)
                 sampled = max(int(done * 0.05), 1)  # QA team re-checks 5% of tasks
                 passed = int(rng.binomial(sampled, min(max(qa, 0), 1)))
 

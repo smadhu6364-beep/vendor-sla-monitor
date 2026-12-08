@@ -835,7 +835,7 @@ date,week,vendor,workstream,hc_planned,hc_present,hours_logged,tasks_target,task
 2026-08-13,11,Vendor D,Annotation,15,15,108.5,900,940,47,47
 2026-08-14,11,Vendor D,Annotation,15,14,105.3,900,913,45,45
 2026-08-17,12,Vendor D,Annotation,15,14,104.8,900,884,44,44
-2026-08-18,12,Vendor D,Annotation,15,15,110.0,900,900,45,43
+2026-08-18,12,Vendor D,Annotation,15,15,110.0,900,900,45,42
 2026-08-19,12,Vendor D,Annotation,15,14,107.3,900,845,42,41
 2026-08-20,12,Vendor D,Annotation,15,15,117.2,900,954,47,42
 2026-08-21,12,Vendor D,Annotation,15,14,104.3,900,846,42,42
@@ -846,69 +846,69 @@ date,week,vendor,workstream,hc_planned,hc_present,hours_logged,tasks_target,task
 2026-08-28,13,Vendor D,Annotation,15,14,100.7,900,883,44,43
 2026-08-31,14,Vendor D,Annotation,15,15,120.4,900,976,48,48
 2026-09-01,14,Vendor D,Annotation,15,15,117.4,900,927,46,45
-2026-09-02,14,Vendor D,Annotation,15,15,113.6,900,934,46,44
-2026-09-03,14,Vendor D,Annotation,15,15,119.2,900,926,46,46
+2026-09-02,14,Vendor D,Annotation,15,15,113.6,900,934,46,43
+2026-09-03,14,Vendor D,Annotation,15,15,119.2,900,926,46,45
 2026-09-04,14,Vendor D,Annotation,15,15,110.4,900,918,45,45
-2026-09-07,15,Vendor D,Annotation,15,15,112.0,900,962,48,46
+2026-09-07,15,Vendor D,Annotation,15,15,112.0,900,962,48,45
 2026-09-08,15,Vendor D,Annotation,15,14,110.3,900,907,45,45
 2026-09-09,15,Vendor D,Annotation,15,14,106.2,900,891,44,44
 2026-09-10,15,Vendor D,Annotation,15,14,104.0,900,847,42,40
 2026-09-11,15,Vendor D,Annotation,15,14,107.0,900,888,44,44
-2026-09-14,16,Vendor D,Annotation,15,14,105.2,900,887,44,41
-2026-09-15,16,Vendor D,Annotation,15,15,108.8,900,968,48,48
+2026-09-14,16,Vendor D,Annotation,15,14,105.2,900,887,44,39
+2026-09-15,16,Vendor D,Annotation,15,15,108.8,900,968,48,47
 2026-09-16,16,Vendor D,Annotation,15,14,109.5,900,862,43,42
-2026-09-17,16,Vendor D,Annotation,15,14,104.2,900,883,44,44
+2026-09-17,16,Vendor D,Annotation,15,14,104.2,900,883,44,43
 2026-09-18,16,Vendor D,Annotation,15,14,103.4,900,885,44,44
-2026-09-21,17,Vendor D,Annotation,15,14,108.5,900,868,43,43
-2026-09-22,17,Vendor D,Annotation,15,15,106.4,900,959,47,47
-2026-09-23,17,Vendor D,Annotation,15,15,111.9,900,918,45,44
-2026-09-24,17,Vendor D,Annotation,15,14,102.0,900,852,42,41
+2026-09-21,17,Vendor D,Annotation,15,14,108.5,900,868,43,42
+2026-09-22,17,Vendor D,Annotation,15,15,106.4,900,959,47,46
+2026-09-23,17,Vendor D,Annotation,15,15,111.9,900,918,45,43
+2026-09-24,17,Vendor D,Annotation,15,14,102.0,900,852,42,40
 2026-09-25,17,Vendor D,Annotation,15,15,113.2,900,918,45,45
 2026-09-28,18,Vendor D,Annotation,15,14,109.5,900,856,42,41
-2026-09-29,18,Vendor D,Annotation,15,14,107.1,900,929,46,45
+2026-09-29,18,Vendor D,Annotation,15,14,107.1,900,929,46,43
 2026-09-30,18,Vendor D,Annotation,15,14,106.5,900,876,43,43
-2026-10-01,18,Vendor D,Annotation,15,14,108.1,900,860,43,43
-2026-10-02,18,Vendor D,Annotation,15,14,106.7,900,835,41,41
-2026-10-05,19,Vendor D,Annotation,15,14,109.3,900,887,44,44
-2026-10-06,19,Vendor D,Annotation,15,15,110.4,900,980,49,49
-2026-10-07,19,Vendor D,Annotation,15,14,106.8,900,862,43,41
-2026-10-08,19,Vendor D,Annotation,15,14,109.5,900,872,43,42
-2026-10-09,19,Vendor D,Annotation,15,14,103.9,900,815,40,39
+2026-10-01,18,Vendor D,Annotation,15,14,108.1,900,860,43,42
+2026-10-02,18,Vendor D,Annotation,15,14,106.7,900,835,41,40
+2026-10-05,19,Vendor D,Annotation,15,14,109.3,900,887,44,43
+2026-10-06,19,Vendor D,Annotation,15,15,110.4,900,980,49,48
+2026-10-07,19,Vendor D,Annotation,15,14,106.8,900,862,43,39
+2026-10-08,19,Vendor D,Annotation,15,14,109.5,900,872,43,41
+2026-10-09,19,Vendor D,Annotation,15,14,103.9,900,815,40,38
 2026-10-12,20,Vendor D,Annotation,15,14,103.2,900,877,43,43
-2026-10-13,20,Vendor D,Annotation,15,14,108.8,900,865,43,40
-2026-10-14,20,Vendor D,Annotation,15,14,107.3,900,865,43,39
+2026-10-13,20,Vendor D,Annotation,15,14,108.8,900,865,43,38
+2026-10-14,20,Vendor D,Annotation,15,14,107.3,900,865,43,36
 2026-10-15,20,Vendor D,Annotation,15,15,115.3,900,932,46,46
-2026-10-16,20,Vendor D,Annotation,15,14,104.7,900,845,42,41
-2026-10-19,21,Vendor D,Annotation,15,14,102.2,900,871,43,43
-2026-10-20,21,Vendor D,Annotation,15,15,114.9,900,950,47,47
-2026-10-21,21,Vendor D,Annotation,15,14,105.6,900,891,44,44
-2026-10-22,21,Vendor D,Annotation,15,14,110.0,900,846,42,40
-2026-10-23,21,Vendor D,Annotation,15,14,106.6,900,862,43,42
-2026-10-26,22,Vendor D,Annotation,15,14,105.1,900,857,42,41
-2026-10-27,22,Vendor D,Annotation,15,15,112.4,900,944,47,47
-2026-10-28,22,Vendor D,Annotation,15,15,113.6,900,958,47,45
-2026-10-29,22,Vendor D,Annotation,15,14,109.9,900,883,44,42
-2026-10-30,22,Vendor D,Annotation,15,15,116.3,900,897,44,44
-2026-11-02,23,Vendor D,Annotation,15,15,114.5,900,898,44,43
-2026-11-03,23,Vendor D,Annotation,15,14,101.8,900,888,44,44
-2026-11-04,23,Vendor D,Annotation,15,15,112.7,900,960,48,47
-2026-11-05,23,Vendor D,Annotation,15,14,100.4,900,874,43,43
-2026-11-06,23,Vendor D,Annotation,15,14,107.6,900,875,43,43
-2026-11-09,24,Vendor D,Annotation,15,14,105.7,900,839,41,40
-2026-11-10,24,Vendor D,Annotation,15,15,112.1,900,929,46,46
-2026-11-11,24,Vendor D,Annotation,15,14,106.3,900,903,45,44
-2026-11-12,24,Vendor D,Annotation,15,15,114.0,900,928,46,45
-2026-11-13,24,Vendor D,Annotation,15,14,104.3,900,921,46,46
-2026-11-16,25,Vendor D,Annotation,15,15,114.8,900,922,46,45
-2026-11-17,25,Vendor D,Annotation,15,14,106.3,900,886,44,42
-2026-11-18,25,Vendor D,Annotation,15,14,111.1,900,847,42,42
-2026-11-19,25,Vendor D,Annotation,15,15,111.3,900,916,45,44
-2026-11-20,25,Vendor D,Annotation,15,14,105.1,900,818,40,39
-2026-11-23,26,Vendor D,Annotation,15,14,109.4,900,840,42,40
-2026-11-24,26,Vendor D,Annotation,15,15,116.2,900,909,45,44
-2026-11-25,26,Vendor D,Annotation,15,14,105.9,900,908,45,44
-2026-11-26,26,Vendor D,Annotation,15,15,116.4,900,933,46,46
-2026-11-27,26,Vendor D,Annotation,15,14,107.3,900,871,43,42
+2026-10-16,20,Vendor D,Annotation,15,14,104.7,900,845,42,39
+2026-10-19,21,Vendor D,Annotation,15,14,102.2,900,871,43,42
+2026-10-20,21,Vendor D,Annotation,15,15,114.9,900,950,47,45
+2026-10-21,21,Vendor D,Annotation,15,14,105.6,900,891,44,43
+2026-10-22,21,Vendor D,Annotation,15,14,110.0,900,846,42,38
+2026-10-23,21,Vendor D,Annotation,15,14,106.6,900,862,43,41
+2026-10-26,22,Vendor D,Annotation,15,14,105.1,900,857,42,39
+2026-10-27,22,Vendor D,Annotation,15,15,112.4,900,944,47,46
+2026-10-28,22,Vendor D,Annotation,15,15,113.6,900,958,47,43
+2026-10-29,22,Vendor D,Annotation,15,14,109.9,900,883,44,40
+2026-10-30,22,Vendor D,Annotation,15,15,116.3,900,897,44,42
+2026-11-02,23,Vendor D,Annotation,15,15,114.5,900,898,44,41
+2026-11-03,23,Vendor D,Annotation,15,14,101.8,900,888,44,42
+2026-11-04,23,Vendor D,Annotation,15,15,112.7,900,960,48,45
+2026-11-05,23,Vendor D,Annotation,15,14,100.4,900,874,43,41
+2026-11-06,23,Vendor D,Annotation,15,14,107.6,900,875,43,42
+2026-11-09,24,Vendor D,Annotation,15,14,105.7,900,839,41,38
+2026-11-10,24,Vendor D,Annotation,15,15,112.1,900,929,46,45
+2026-11-11,24,Vendor D,Annotation,15,14,106.3,900,903,45,42
+2026-11-12,24,Vendor D,Annotation,15,15,114.0,900,928,46,42
+2026-11-13,24,Vendor D,Annotation,15,14,104.3,900,921,46,45
+2026-11-16,25,Vendor D,Annotation,15,15,114.8,900,922,46,42
+2026-11-17,25,Vendor D,Annotation,15,14,106.3,900,886,44,39
+2026-11-18,25,Vendor D,Annotation,15,14,111.1,900,847,42,41
+2026-11-19,25,Vendor D,Annotation,15,15,111.3,900,916,45,42
+2026-11-20,25,Vendor D,Annotation,15,14,105.1,900,818,40,37
+2026-11-23,26,Vendor D,Annotation,15,14,109.4,900,840,42,36
+2026-11-24,26,Vendor D,Annotation,15,15,116.2,900,909,45,42
+2026-11-25,26,Vendor D,Annotation,15,14,105.9,900,908,45,42
+2026-11-26,26,Vendor D,Annotation,15,15,116.4,900,933,46,45
+2026-11-27,26,Vendor D,Annotation,15,14,107.3,900,871,43,40
 2026-06-01,1,Vendor D,Model evaluation,9,8,60.4,540,502,25,25
 2026-06-02,1,Vendor D,Model evaluation,9,9,68.9,540,592,29,29
 2026-06-03,1,Vendor D,Model evaluation,9,9,66.8,540,567,28,26
@@ -969,7 +969,7 @@ date,week,vendor,workstream,hc_planned,hc_present,hours_logged,tasks_target,task
 2026-08-19,12,Vendor D,Model evaluation,9,8,64.0,540,490,24,23
 2026-08-20,12,Vendor D,Model evaluation,9,9,67.7,540,562,28,28
 2026-08-21,12,Vendor D,Model evaluation,9,8,63.8,540,497,24,23
-2026-08-24,13,Vendor D,Model evaluation,9,9,67.2,540,587,29,28
+2026-08-24,13,Vendor D,Model evaluation,9,9,67.2,540,587,29,27
 2026-08-25,13,Vendor D,Model evaluation,9,9,67.6,540,558,27,27
 2026-08-26,13,Vendor D,Model evaluation,9,8,57.7,540,483,24,24
 2026-08-27,13,Vendor D,Model evaluation,9,9,64.8,540,545,27,27
@@ -981,64 +981,64 @@ date,week,vendor,workstream,hc_planned,hc_present,hours_logged,tasks_target,task
 2026-09-04,14,Vendor D,Model evaluation,9,9,66.8,540,556,27,27
 2026-09-07,15,Vendor D,Model evaluation,9,8,61.1,540,479,23,23
 2026-09-08,15,Vendor D,Model evaluation,9,9,70.1,540,572,28,28
-2026-09-09,15,Vendor D,Model evaluation,9,9,68.9,540,551,27,27
+2026-09-09,15,Vendor D,Model evaluation,9,9,68.9,540,551,27,26
 2026-09-10,15,Vendor D,Model evaluation,9,9,68.8,540,589,29,29
 2026-09-11,15,Vendor D,Model evaluation,9,9,65.8,540,543,27,27
-2026-09-14,16,Vendor D,Model evaluation,9,9,69.5,540,583,29,27
-2026-09-15,16,Vendor D,Model evaluation,9,8,60.9,540,500,25,25
+2026-09-14,16,Vendor D,Model evaluation,9,9,69.5,540,583,29,26
+2026-09-15,16,Vendor D,Model evaluation,9,8,60.9,540,500,25,24
 2026-09-16,16,Vendor D,Model evaluation,9,9,69.8,540,546,27,27
 2026-09-17,16,Vendor D,Model evaluation,9,9,69.3,540,568,28,28
 2026-09-18,16,Vendor D,Model evaluation,9,9,65.3,540,561,28,28
-2026-09-21,17,Vendor D,Model evaluation,9,9,69.9,540,565,28,24
+2026-09-21,17,Vendor D,Model evaluation,9,9,69.9,540,565,28,22
 2026-09-22,17,Vendor D,Model evaluation,9,9,70.6,540,567,28,28
 2026-09-23,17,Vendor D,Model evaluation,9,9,66.8,540,591,29,29
 2026-09-24,17,Vendor D,Model evaluation,9,9,68.9,540,534,26,26
 2026-09-25,17,Vendor D,Model evaluation,9,9,67.5,540,558,27,26
-2026-09-28,18,Vendor D,Model evaluation,9,9,70.9,540,568,28,28
-2026-09-29,18,Vendor D,Model evaluation,9,9,66.9,540,561,28,28
+2026-09-28,18,Vendor D,Model evaluation,9,9,70.9,540,568,28,27
+2026-09-29,18,Vendor D,Model evaluation,9,9,66.9,540,561,28,27
 2026-09-30,18,Vendor D,Model evaluation,9,9,68.5,540,526,26,26
-2026-10-01,18,Vendor D,Model evaluation,9,9,69.5,540,566,28,28
-2026-10-02,18,Vendor D,Model evaluation,9,9,67.7,540,543,27,27
-2026-10-05,19,Vendor D,Model evaluation,9,9,65.9,540,579,28,27
-2026-10-06,19,Vendor D,Model evaluation,9,9,68.7,540,571,28,28
-2026-10-07,19,Vendor D,Model evaluation,9,9,68.8,540,533,26,26
+2026-10-01,18,Vendor D,Model evaluation,9,9,69.5,540,566,28,27
+2026-10-02,18,Vendor D,Model evaluation,9,9,67.7,540,543,27,26
+2026-10-05,19,Vendor D,Model evaluation,9,9,65.9,540,579,28,26
+2026-10-06,19,Vendor D,Model evaluation,9,9,68.7,540,571,28,27
+2026-10-07,19,Vendor D,Model evaluation,9,9,68.8,540,533,26,25
 2026-10-08,19,Vendor D,Model evaluation,9,9,69.1,540,567,28,28
-2026-10-09,19,Vendor D,Model evaluation,9,8,60.7,540,491,24,22
-2026-10-12,20,Vendor D,Model evaluation,9,9,67.8,540,575,28,27
+2026-10-09,19,Vendor D,Model evaluation,9,8,60.7,540,491,24,21
+2026-10-12,20,Vendor D,Model evaluation,9,9,67.8,540,575,28,26
 2026-10-13,20,Vendor D,Model evaluation,9,9,67.9,540,550,27,27
-2026-10-14,20,Vendor D,Model evaluation,9,8,58.2,540,506,25,25
+2026-10-14,20,Vendor D,Model evaluation,9,8,58.2,540,506,25,24
 2026-10-15,20,Vendor D,Model evaluation,9,9,66.1,540,538,26,26
-2026-10-16,20,Vendor D,Model evaluation,9,9,66.7,540,553,27,26
-2026-10-19,21,Vendor D,Model evaluation,9,9,70.4,540,555,27,25
+2026-10-16,20,Vendor D,Model evaluation,9,9,66.7,540,553,27,25
+2026-10-19,21,Vendor D,Model evaluation,9,9,70.4,540,555,27,24
 2026-10-20,21,Vendor D,Model evaluation,9,8,60.6,540,497,24,24
-2026-10-21,21,Vendor D,Model evaluation,9,9,69.9,540,583,29,29
-2026-10-22,21,Vendor D,Model evaluation,9,8,61.9,540,488,24,22
-2026-10-23,21,Vendor D,Model evaluation,9,9,66.9,540,568,28,28
-2026-10-26,22,Vendor D,Model evaluation,9,9,70.0,540,544,27,26
+2026-10-21,21,Vendor D,Model evaluation,9,9,69.9,540,583,29,28
+2026-10-22,21,Vendor D,Model evaluation,9,8,61.9,540,488,24,20
+2026-10-23,21,Vendor D,Model evaluation,9,9,66.9,540,568,28,27
+2026-10-26,22,Vendor D,Model evaluation,9,9,70.0,540,544,27,24
 2026-10-27,22,Vendor D,Model evaluation,9,9,68.7,540,580,29,29
 2026-10-28,22,Vendor D,Model evaluation,9,9,67.9,540,555,27,27
-2026-10-29,22,Vendor D,Model evaluation,9,8,62.1,540,485,24,24
+2026-10-29,22,Vendor D,Model evaluation,9,8,62.1,540,485,24,23
 2026-10-30,22,Vendor D,Model evaluation,9,9,64.6,540,577,28,28
-2026-11-02,23,Vendor D,Model evaluation,9,9,68.3,540,594,29,29
+2026-11-02,23,Vendor D,Model evaluation,9,9,68.3,540,594,29,28
 2026-11-03,23,Vendor D,Model evaluation,9,9,69.1,540,563,28,28
-2026-11-04,23,Vendor D,Model evaluation,9,9,67.3,540,564,28,26
-2026-11-05,23,Vendor D,Model evaluation,9,9,66.6,540,550,27,24
+2026-11-04,23,Vendor D,Model evaluation,9,9,67.3,540,564,28,24
+2026-11-05,23,Vendor D,Model evaluation,9,9,66.6,540,550,27,22
 2026-11-06,23,Vendor D,Model evaluation,9,9,69.3,540,539,26,26
 2026-11-09,24,Vendor D,Model evaluation,9,9,70.3,540,601,30,30
 2026-11-10,24,Vendor D,Model evaluation,9,9,71.3,540,580,29,29
-2026-11-11,24,Vendor D,Model evaluation,9,9,70.0,540,556,27,27
+2026-11-11,24,Vendor D,Model evaluation,9,9,70.0,540,556,27,26
 2026-11-12,24,Vendor D,Model evaluation,9,9,68.0,540,562,28,28
-2026-11-13,24,Vendor D,Model evaluation,9,9,69.8,540,559,27,27
-2026-11-16,25,Vendor D,Model evaluation,9,9,65.8,540,556,27,27
-2026-11-17,25,Vendor D,Model evaluation,9,9,69.3,540,585,29,29
-2026-11-18,25,Vendor D,Model evaluation,9,9,68.4,540,562,28,28
-2026-11-19,25,Vendor D,Model evaluation,9,9,69.1,540,570,28,28
-2026-11-20,25,Vendor D,Model evaluation,9,9,63.2,540,554,27,26
-2026-11-23,26,Vendor D,Model evaluation,9,9,71.3,540,549,27,26
-2026-11-24,26,Vendor D,Model evaluation,9,9,68.3,540,563,28,27
-2026-11-25,26,Vendor D,Model evaluation,9,9,67.2,540,570,28,25
-2026-11-26,26,Vendor D,Model evaluation,9,9,65.7,540,589,29,29
-2026-11-27,26,Vendor D,Model evaluation,9,9,65.0,540,543,27,26
+2026-11-13,24,Vendor D,Model evaluation,9,9,69.8,540,559,27,26
+2026-11-16,25,Vendor D,Model evaluation,9,9,65.8,540,556,27,26
+2026-11-17,25,Vendor D,Model evaluation,9,9,69.3,540,585,29,28
+2026-11-18,25,Vendor D,Model evaluation,9,9,68.4,540,562,28,26
+2026-11-19,25,Vendor D,Model evaluation,9,9,69.1,540,570,28,27
+2026-11-20,25,Vendor D,Model evaluation,9,9,63.2,540,554,27,24
+2026-11-23,26,Vendor D,Model evaluation,9,9,71.3,540,549,27,24
+2026-11-24,26,Vendor D,Model evaluation,9,9,68.3,540,563,28,26
+2026-11-25,26,Vendor D,Model evaluation,9,9,67.2,540,570,28,22
+2026-11-26,26,Vendor D,Model evaluation,9,9,65.7,540,589,29,27
+2026-11-27,26,Vendor D,Model evaluation,9,9,65.0,540,543,27,24
 2026-06-01,1,Vendor E,Annotation,22,21,159.2,1320,1295,64,63
 2026-06-02,1,Vendor E,Annotation,22,21,168.5,1320,1367,68,64
 2026-06-03,1,Vendor E,Annotation,22,21,159.3,1320,1310,65,65
