@@ -79,7 +79,7 @@ def incidents(weekly: pd.DataFrame) -> pd.DataFrame:
     checks = {
         "Quality below 95% SLA": ~weekly["quality_met"],
         "Quality out of control (p-chart)": weekly["qa_out_of_control"],
-        "Quality drifting down (CUSUM)": weekly["cusum_alarm"],
+        "Quality drifting down (CUSUM)": weekly.get("cusum_alarm", pd.Series(False, index=weekly.index)),
         "Output below 98% of target": ~weekly["output_met"],
         "Attendance below 92%": ~weekly["attendance_met"],
     }
